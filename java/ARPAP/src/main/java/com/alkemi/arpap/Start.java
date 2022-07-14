@@ -1,5 +1,6 @@
 package com.alkemi.arpap;
 
+import static com.alkemi.arpap.conf.Constants.ids;
 import com.alkemi.arpap.service.CoinGeckoApi;
 import com.alkemi.arpap.service.CurveApi;
 import com.alkemi.arpap.service.ZapperApi;
@@ -14,7 +15,6 @@ public class Start {
     static CurveApi curveApi;
     static CoinGeckoApi geckoApi;
     static ZapperApi zapperApi;
-    static String[] ids;
 
     static SimpleDateFormat sdf = new SimpleDateFormat("EEE, MMM d, yyyy hh:mm:ss a z");
 
