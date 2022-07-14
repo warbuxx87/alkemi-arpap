@@ -1,0 +1,26 @@
+package com.alkemi.arpap.conf;
+
+public class Constants {
+
+    public static final int OFFSET = 100;
+    public static final int BLOCK_OF_FIRST_DEPOSIT = 11560575;
+    public static final double TEN_TO_18 = Math.pow(10, 18);
+    public static final String DIVIDER = "=======================================================================================";
+    public static final String ALK_COIN_NAME = "alkemi-network-dao-token";
+    public static final String ALK_CONTRACT_ADDRESS = "0x6c16119b20fa52600230f074b349da3cb861a7e3";
+    public static final String WETH_CONTRACT_ADDRESS = "0x1f52453b32bfab737247114d56d756a6c37dd9ef";
+    public static final String USDC_CONTRACT_ADDRESS = "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48";
+    public static final String DAI_CONTRACT_ADDRESS = "0x6b175474e89094c44da98b954eedeac495271d0f";
+    public static final String WBTC_CONTRACT_ADDRESS = "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599";
+    public static final String OLCH_URL = "https://api.coingecko.com/api/v3/coins/{0}/ohlc?vs_currency={1}&days={2}";
+    public static final String CURVE_POOL_URL = "https://api.curve.fi/api/getPools/ethereum/main";
+    public static final String ZAPPER_API_URL = "https://api.zapper.fi/v2/";
+    public static final String FUND_ADDRESS = "0xe618222a146f6a6e77efddfcabb9b0b8fdd88a93";
+    public static final String ZAPPER_PUBLIC_KEY = "0x123ceac83c6d5110671f09e96c0f8076ce4bc839";
+    public static final String ZAPPER_API_KEY = "***REMOVED***";
+    public static final String CVX_CRV_TOKEN_ADDRESS = "***REMOVED***";
+    
+    //"balances?addresses%5B%5D="
+    //"&networks%5B%5D=ethereum";
+
+}

@@ -1,0 +1,49 @@
+{
+    "categoriesTotal": {
+        "claimable": 3608.259372119405,
+        "debt": -184973.65847069034,
+        "deposits": 0,
+        "locked": 0,
+        "nft": 0,
+        "vesting": 0,
+        "wallet": 0
+    },
+    "assetTotal": 237669.58018718447,
+    "claimablePerNetwork": {
+        "ethereum": 3608.259372119405
+    },
+    "debtTotal": -184973.65847069034,
+    "netTotal": 52695.92171649409,
+    "netTotalWithNfts": 52695.92171649409,
+    "networkTotals": {
+        "ethereum": 52695.92171649409
+    },
+    "stats": {
+        "topHoldings": [{
+                "key": "alkemi",
+                "appId": "alkemi",
+                "label": "Alkemi Network",
+                "balanceUSD": 52695.92171649409,
+                "pctHolding": 1
+            }, {
+                "key": "other",
+                "appId": "other",
+                "label": "Other",
+                "balanceUSD": 0,
+                "pctHolding": 0
+            }],
+        "topHoldingsWithNfts": [{
+                "key": "alkemi",
+                "appId": "alkemi",
+                "label": "Alkemi Network",
+                "balanceUSD": 52695.92171649409,
+                "pctHolding": 1
+            }, {
+                "key": "other",
+                "appId": "other",
+                "label": "Other",
+                "balanceUSD": 0,
+                "pctHolding": 0
+            }]
+    }
+}

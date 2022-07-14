@@ -1,0 +1,32 @@
+{
+    "id": "0",
+    "address": "0xbEbc44782C7dB0a1A60Cb6fe97d0b483032FF1C7",
+    "coinsAddresses": ["0x6B175474E89094C44Da98b954EedeAC495271d0F", "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48", "0xdAC17F958D2ee523a2206206994597C13D831ec7", "0x0000000000000000000000000000000000000000"],
+    "decimals": ["18", "6", "6", "0"],
+    "underlyingDecimals": ["18", "6", "6", "0", "0", "0", "0", "0"],
+    "assetType": "0",
+    "totalSupply": 0,
+    "implementation": "",
+    "assetTypeName": "usd",
+    "coins": [{
+            "address": "0x6B175474E89094C44Da98b954EedeAC495271d0F",
+            "usdPrice": 1,
+            "decimals": "18",
+            "symbol": "DAI",
+            "poolBalance": "184346083491779560029401151"
+        }, {
+            "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+            "usdPrice": 0.999408,
+            "decimals": "6",
+            "symbol": "USDC",
+            "poolBalance": "185448530742836"
+        }, {
+            "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+            "usdPrice": 0.999429,
+            "decimals": "6",
+            "symbol": "USDT",
+            "poolBalance": "731309066025019"
+        }],
+    "usdTotal": 1.1005763172527347E9,
+    "gaugeAddress": "0xbfcf63294ad7105dea65aa58f8ae5be2d9d0952a"
+}
