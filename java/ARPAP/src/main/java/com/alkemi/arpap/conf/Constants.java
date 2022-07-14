@@ -19,8 +19,17 @@ public class Constants {
     public static final String ZAPPER_PUBLIC_KEY = "0x123ceac83c6d5110671f09e96c0f8076ce4bc839";
     public static final String ZAPPER_API_KEY = "***REMOVED***";
     public static final String CVX_CRV_TOKEN_ADDRESS = "***REMOVED***";
-    
-    //"balances?addresses%5B%5D="
-    //"&networks%5B%5D=ethereum";
 
+    public static final String[] ids = new String[]{
+        //"tile-coin aka  XTC ??
+
+        // OG crypto
+        "bitcoin", "ethereum",
+        
+        // Stable Coins
+        "usd-coin", "dai", "mim", "true-usd", "neutrino", "usdp", "tether",
+        
+        // Altcoins
+        "dogecoin"
+    };
 }

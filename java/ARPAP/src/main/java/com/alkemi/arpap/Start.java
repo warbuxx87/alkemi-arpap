@@ -31,16 +31,6 @@ public class Start {
         curveApi = new CurveApi();
         geckoApi = new CoinGeckoApi();
         zapperApi = new ZapperApi();
-        ids = new String[]{
-            //"tile-coin aka  XTC ??
-
-            // OG crypto
-            "bitcoin", "ethereum",
-            // Stable Coins
-            "usd-coin", "dai", "mim", "true-usd", "neutrino", "usdp", "tether",
-            // Altcoins
-            "dogecoin"
-        };
     }
 
     private static void printZapperAccountSummary() throws Exception {
