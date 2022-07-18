@@ -20,8 +20,8 @@ public class Start {
 
     public static void main(String[] args) throws Exception {
         init();
-        printAllCoinsDetail();
-        printPoolDetails();
+//        printAllCoinsDetail();
+//        printPoolDetails();
         printZapperAccountSummary();
         geckoApi.shutdown();
     }
@@ -34,6 +34,9 @@ public class Start {
     }
 
     private static void printZapperAccountSummary() throws Exception {
+        final String balances = zapperApi.getBalances();
+        System.out.println(balances);
+
         final List<List<Double>> prices = zapperApi.getPrices();
         System.out.println(String.format("%40s %40s", "UTCcode", "USDPrice"));
         for (List<Double> list : prices) {

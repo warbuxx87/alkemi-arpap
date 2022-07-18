@@ -27,16 +27,12 @@ public class ZapperApi extends CoinGeckoApiClientImpl {
         return prices;
     }
 
-    public List<List<Double>> getBalances() throws Exception {
+    public String getBalances() throws Exception {
         String url = ZAPPER_API_URL + "balances?"
                 + "addresses%5B%5D=" + FUND_ADDRESS + "&"
-                + "networks%5B%5D=ethereum";
+                + "networks%5B%5D=ethereum&bundled=false";
         final String jsonString = getStringFromUrl(url);
-        List<List<Double>> map
-                = mapper.readValue(jsonString, new TypeReference<List<List<Double>>>() {
-                }
-                );
-        return map;
+        return jsonString;
     }
 
 }
