@@ -1,23 +1,29 @@
 package com.alkemi.arpap;
 
 import static com.alkemi.arpap.conf.Constants.ids;
-import com.alkemi.arpap.service.CoinGeckoApi;
-import com.alkemi.arpap.service.CurveApi;
-import com.alkemi.arpap.service.ZapperApi;
+import com.alkemi.arpap.service.CoinGeckoApiService;
+import com.alkemi.arpap.service.CurveApiService;
+import com.alkemi.arpap.service.FileService;
+import static com.alkemi.arpap.service.FileService.writeFile;
+import com.alkemi.arpap.service.YahooFinanceApiService;
+import com.alkemi.arpap.service.ZapperApiService;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.litesoftwares.coingecko.domain.Coins.CoinFullData;
+import java.io.IOException;
 import java.text.SimpleDateFormat;
+import java.util.Date;
 import java.util.List;
 import java.util.TimeZone;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 
 public class Start {
 
-    static CurveApi curveApi;
-    static CoinGeckoApi geckoApi;
-    static ZapperApi zapperApi;
-    static Logger logger = LoggerFactory.getLogger(Start.class);
+    static CurveApiService curveApi;
+    static CoinGeckoApiService geckoApi;
+    static ZapperApiService zapperApi;
+    static YahooFinanceApiService yahooApi;
+//    static Logger logger = LoggerFactory.getLogger(Start.class);
+    static FileService fs;
+
     static SimpleDateFormat sdf = new SimpleDateFormat("EEE, MMM d, yyyy hh:mm:ss a z");
 
     public static void main(String[] args) throws Exception {
@@ -25,44 +31,58 @@ public class Start {
         printAllCoinsDetail();
 //        printPoolDetails();
 //        printZapperAccountSummary();
+//        printYahooFinanceDetail();
         geckoApi.shutdown();
     }
 
     public static void init() {
         sdf.setTimeZone(TimeZone.getTimeZone("UTC"));
-        curveApi = new CurveApi();
-        geckoApi = new CoinGeckoApi();
-        zapperApi = new ZapperApi();
+        curveApi = new CurveApiService();
+        geckoApi = new CoinGeckoApiService();
+        zapperApi = new ZapperApiService();
+        yahooApi = new YahooFinanceApiService();
+        fs = new FileService();
+    }
+
+    private static void printYahooFinanceDetail() throws Exception {
+        String report = "printYahooFinanceDetail";
+        final JsonNode balances = yahooApi.getSNP();
+        report += "\r\n" + balances;
+        writeFile("printYahooFinanceDetail." + new Date().getTime() + ".raw.txt", report);
+        writeFile("printYahooFinanceDetail." + new Date().getTime() + ".report.txt", report);
     }
 
     private static void printZapperAccountSummary() throws Exception {
+        String report = "printZapperAccountSummary";
         final String balances = zapperApi.getBalances();
-        logger.info(balances);
-
+        report += "\r\n" + (balances);
         final List<List<Double>> prices = zapperApi.getPrices();
-        logger.info(String.format("%40s %40s", "UTCcode", "USDPrice"));
+        report += "\r\n" + (String.format("%40s %40s", "UTCcode", "USDPrice"));
         for (List<Double> list : prices) {
-            logger.info(String.format("%40s %40f", sdf.format(list.get(0)), list.get(1)));
+            report += "\r\n" + (String.format("%40s %40f", sdf.format(list.get(0)), list.get(1)));
         }
+        writeFile("printZapperAccountSummary." + new Date().getTime() + ".raw.txt", balances);
+        writeFile("printZapperAccountSummary." + new Date().getTime() + ".report.txt", report);
     }
 
     private static void printPoolDetails() throws Exception {
+        String report = "printPoolDetails";
         JsonNode pools = curveApi.getPoolInfo();
         for (int i = 0; i < pools.size(); i++) {
-            logger.info("------------------------------------------------");
+            report += "\r\n" + ("------------------------------------------------");
             final JsonNode pool = pools.get(i);
             final JsonNode name = pool.get("name");
             final JsonNode usdTotal = pool.get("usdTotal");
             if (name != null) {
-                logger.info("Pool Name " + name);
+                report += "\r\n" + ("Pool Name " + name);
             } else {
-                logger.info(pool.get("id").asText());
+                report += "\r\n" + (pool.get("id").asText());
             }
-            logger.info("usdTotal " + usdTotal.asLong());
-            logger.info(pool.get("coins").size() + " coins in the pool;");
+            report += "\r\n" + ("usdTotal " + usdTotal.asLong());
+            report += "\r\n" + (pool.get("coins").size() + " coins in the pool;");
             for (int j = 0; j < pool.get("coins").size(); j++) {
                 final JsonNode coinInfo = pool.get("coins").get(j);
-                logger.info(coinInfo.toString());
+                report += "\r\n" + (coinInfo.toString());
             }
         }
     }
@@ -99,7 +119,8 @@ public class Start {
         }
     }
 
-    private static void printAllCoinsDetail() {
+    private static void printAllCoinsDetail() throws IOException {
+        String report = "printCoinDetails";
         for (String id : ids) {
             CoinFullData coinById = null;
             try {
@@ -108,26 +129,30 @@ public class Start {
                 e.printStackTrace();
                 System.exit(-1);
             }
-            printCoinDetails(coinById);
+            report += printCoinDetails(coinById);
         }
+        writeFile("CoinDetails." + new Date().getTime() + ".raw.txt", report);
+        writeFile("CoinDetails." + new Date().getTime() + ".report.txt", report);
     }
 
-    private static void printCoinDetails(CoinFullData ci) {
-        logger.info("--------------------------------------------------------------");
-        logger.info(String.format("%30s %30s", "LastUpdated", ci.getMarketData().getLastUpdated()));
-        logger.info(String.format("%30s %30s", "Name", ci.getName()));
-        logger.info(String.format("%30s %30s", "Rank", ci.getCoingeckoRank()));
-        logger.info(String.format("%30s %30s", "getCategories", ci.getCategories().size()));
-        logger.info(String.format("%30s %30f", "CurrentPrice", ci.getMarketData().getCurrentPrice().get("usd")));
-        logger.info(String.format("%30s %30f", "AllTimeHigh", ci.getMarketData().getAth().get("usd")));
-        logger.info(String.format("%30s %30f", "AllTimeHigh%", ci.getMarketData().getAthChangePercentage().get("usd")));
-        logger.info(String.format("%30s %30f", "MarketCap", ci.getMarketData().getMarketCap().get("usd")));
-        logger.info(String.format("%30s %30f", "TotalSupply", ci.getMarketData().getTotalSupply()));
-        logger.info(String.format("%30s %30s", "TotalVolume", ci.getMarketData().getTotalVolume().get("usd")));
-        logger.info(String.format("%30s %30f", "CirculatingSupply", ci.getMarketData().getCirculatingSupply()));
-        logger.info(String.format("%30s %30f", "PriceDltaOver200d", ci.getMarketData().getPriceChangePercentage200d()));
-        logger.info(String.format("%30s %30f", "365DayVolatility", getVolatility(ci, 365)));
-        logger.info(String.format("%30s %30f", "30DayVolatility", getVolatility(ci, 30)));
+    private static String printCoinDetails(CoinFullData ci) {
+        String report = "";
+        report += "\r\n" + ("--------------------------------------------------------------");
+        report += "\r\n" + (String.format("%30s %30s", "LastUpdated", ci.getMarketData().getLastUpdated()));
+        report += "\r\n" + (String.format("%30s %30s", "Name", ci.getName()));
+        report += "\r\n" + (String.format("%30s %30s", "Rank", ci.getCoingeckoRank()));
+        report += "\r\n" + (String.format("%30s %30s", "getCategories", ci.getCategories().size()));
+        report += "\r\n" + (String.format("%30s %30f", "CurrentPrice", ci.getMarketData().getCurrentPrice().get("usd")));
+        report += "\r\n" + (String.format("%30s %30f", "AllTimeHigh", ci.getMarketData().getAth().get("usd")));
+        report += "\r\n" + (String.format("%30s %30f", "AllTimeHigh%", ci.getMarketData().getAthChangePercentage().get("usd")));
+        report += "\r\n" + (String.format("%30s %30f", "MarketCap", ci.getMarketData().getMarketCap().get("usd")));
+        report += "\r\n" + (String.format("%30s %30f", "TotalSupply", ci.getMarketData().getTotalSupply()));
+        report += "\r\n" + (String.format("%30s %30s", "TotalVolume", ci.getMarketData().getTotalVolume().get("usd")));
+        report += "\r\n" + (String.format("%30s %30f", "CirculatingSupply", ci.getMarketData().getCirculatingSupply()));
+        report += "\r\n" + (String.format("%30s %30f", "PriceDltaOver200d", ci.getMarketData().getPriceChangePercentage200d()));
+        report += "\r\n" + (String.format("%30s %30f", "365DayVolatility", getVolatility(ci, 365)));
+        report += "\r\n" + (String.format("%30s %30f", "30DayVolatility", getVolatility(ci, 30)));
+        return report;
     }
 
 }

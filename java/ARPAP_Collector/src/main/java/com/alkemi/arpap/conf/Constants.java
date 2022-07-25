@@ -15,6 +15,7 @@ public class Constants {
     public static final String OLCH_URL = "https://api.coingecko.com/api/v3/coins/{0}/ohlc?vs_currency={1}&days={2}";
     public static final String CURVE_POOL_URL = "https://api.curve.fi/api/getPools/ethereum/main";
     public static final String ZAPPER_API_URL = "https://api.zapper.fi/v2/";
+    public static final String YAHOO_FINANCE_API_URL = "https://query2.finance.yahoo.com/v8/finance/chart/%5EGSPC";
     public static final String FUND_ADDRESS = "0xe618222a146f6a6e77efddfcabb9b0b8fdd88a93";
     public static final String ZAPPER_PUBLIC_KEY = "0x123ceac83c6d5110671f09e96c0f8076ce4bc839";
     public static final String ZAPPER_API_KEY = "***REMOVED***";

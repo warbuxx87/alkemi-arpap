@@ -12,7 +12,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class CoinGeckoApi extends CoinGeckoApiClientImpl {
+public class CoinGeckoApiService extends CoinGeckoApiClientImpl {
 
     Map<String, BigDecimal> coinPrices = new HashMap<>();
     final static ObjectMapper mapper = new ObjectMapper();
