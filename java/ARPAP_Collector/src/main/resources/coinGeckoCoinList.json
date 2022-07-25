@@ -1,0 +1,14 @@
+{
+    "coins": [
+        "bitcoin",
+        "ethereum",
+        "usd-coin",
+        "dai",
+        "mim",
+        "true-usd",
+        "neutrino",
+        "usdp",
+        "tether",
+        "dogecoin"
+    ]
+}

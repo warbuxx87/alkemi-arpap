@@ -38,15 +38,15 @@ public class Start {
             geckoApi.shutdown();
         }
         try {
+            printCrvCvxReport();
+        } catch (Exception exception) {
+        }
+        try {
             printCurveReport();
         } catch (Exception exception) {
         }
         try {
             printZapperAccountBalancesReport();
-        } catch (Exception exception) {
-        }
-        try {
-            printCrvCvxReport();
         } catch (Exception exception) {
         }
         try {
@@ -100,10 +100,9 @@ public class Start {
             final JsonNode pool = pools.get(i);
             final JsonNode name = pool.get("name");
             final JsonNode usdTotal = pool.get("usdTotal");
+            report += "\r\n" + (pool.get("id").asText());
             if (name != null) {
                 report += "\r\n" + ("Pool Name " + name);
-            } else {
-                report += "\r\n" + (pool.get("id").asText());
             }
             report += "\r\n" + ("usdTotal " + usdTotal.asLong());
             report += "\r\n" + (pool.get("coins").size() + " coins in the pool;");
