@@ -21,18 +21,38 @@ public class Start {
     static CoinGeckoApiService geckoApi;
     static ZapperApiService zapperApi;
     static YahooFinanceApiService yahooApi;
-//    static Logger logger = LoggerFactory.getLogger(Start.class);
     static FileService fs;
 
     static SimpleDateFormat sdf = new SimpleDateFormat("EEE, MMM d, yyyy hh:mm:ss a z");
 
     public static void main(String[] args) throws Exception {
         init();
-        printAllCoinsDetail();
-//        printPoolDetails();
-//        printZapperAccountSummary();
-//        printYahooFinanceDetail();
-        geckoApi.shutdown();
+        runReports();
+    }
+
+    private static void runReports() {
+        try {
+            printCoinGeckoReport();
+        } catch (IOException iOException) {
+        } finally {
+            geckoApi.shutdown();
+        }
+        try {
+            printCurveReport();
+        } catch (Exception exception) {
+        }
+        try {
+            printZapperAccountBalancesReport();
+        } catch (Exception exception) {
+        }
+        try {
+            printCrvCvxReport();
+        } catch (Exception exception) {
+        }
+        try {
+            printYahooFinanceReport();
+        } catch (Exception exception) {
+        }
     }
 
     public static void init() {
@@ -44,29 +64,36 @@ public class Start {
         fs = new FileService();
     }
 
-    private static void printYahooFinanceDetail() throws Exception {
+    private static void printYahooFinanceReport() throws Exception {
         String report = "printYahooFinanceDetail";
         final JsonNode balances = yahooApi.getSNP();
         report += "\r\n" + balances;
-        writeFile("printYahooFinanceDetail." + new Date().getTime() + ".raw.txt", report);
-        writeFile("printYahooFinanceDetail." + new Date().getTime() + ".report.txt", report);
+        writeFile("YahooFinanceDetail." + new Date().getTime() + ".raw.txt", report);
+        writeFile("YahooFinanceDetail." + new Date().getTime() + ".report.txt", report);
     }
 
-    private static void printZapperAccountSummary() throws Exception {
-        String report = "printZapperAccountSummary";
-        final String balances = zapperApi.getBalances();
-        report += "\r\n" + (balances);
-        final List<List<Double>> prices = zapperApi.getPrices();
+    private static void printCrvCvxReport() throws Exception {
+        String report = "CvXcrvPrices";
+        final List<List<Double>> prices = zapperApi.getCrvCvxPrices();
         report += "\r\n" + (String.format("%40s %40s", "UTCcode", "USDPrice"));
         for (List<Double> list : prices) {
             report += "\r\n" + (String.format("%40s %40f", sdf.format(list.get(0)), list.get(1)));
         }
-        writeFile("printZapperAccountSummary." + new Date().getTime() + ".raw.txt", balances);
-        writeFile("printZapperAccountSummary." + new Date().getTime() + ".report.txt", report);
+        writeFile("CvXcrvPrices." + new Date().getTime() + ".raw.txt", prices.toString());
+        writeFile("CvXcrvPrices." + new Date().getTime() + ".report.txt", report);
     }
 
-    private static void printPoolDetails() throws Exception {
-        String report = "printPoolDetails";
+    private static void printZapperAccountBalancesReport() throws Exception {
+        String report = "printZapperAccountSummary";
+        final String balances = zapperApi.getBalances();
+        report += "\r\n" + (balances);
+        writeFile("ZapperAccountBalances." + new Date().getTime() + ".raw.txt", balances);
+        writeFile("ZapperAccountBalances." + new Date().getTime() + ".report.txt", report);
+
+    }
+
+    private static void printCurveReport() throws Exception {
+        String report = "printCurveDetails";
         JsonNode pools = curveApi.getPoolInfo();
         for (int i = 0; i < pools.size(); i++) {
             report += "\r\n" + ("------------------------------------------------");
@@ -85,6 +112,8 @@ public class Start {
                 report += "\r\n" + (coinInfo.toString());
             }
         }
+        writeFile("CurveDetails." + new Date().getTime() + ".raw.txt", report);
+        writeFile("CurveDetails." + new Date().getTime() + ".report.txt", report);
     }
 
     private static double getVolatility(CoinFullData ci, int days) {
@@ -119,8 +148,8 @@ public class Start {
         }
     }
 
-    private static void printAllCoinsDetail() throws IOException {
-        String report = "printCoinDetails";
+    private static void printCoinGeckoReport() throws IOException {
+        String report = "printCoinGeckoDetail";
         for (String id : ids) {
             CoinFullData coinById = null;
             try {
@@ -131,8 +160,8 @@ public class Start {
             }
             report += printCoinDetails(coinById);
         }
-        writeFile("CoinDetails." + new Date().getTime() + ".raw.txt", report);
-        writeFile("CoinDetails." + new Date().getTime() + ".report.txt", report);
+        writeFile("CoinGeckoDetail." + new Date().getTime() + ".raw.txt", report);
+        writeFile("CoinGeckoDetail." + new Date().getTime() + ".report.txt", report);
     }
 
     private static String printCoinDetails(CoinFullData ci) {
