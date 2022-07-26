@@ -3,8 +3,8 @@ package com.alkemi.arpap;
 import static com.alkemi.arpap.conf.Constants.ids;
 import com.alkemi.arpap.service.CoinGeckoApiService;
 import com.alkemi.arpap.service.CurveApiService;
-import com.alkemi.arpap.service.FileService;
-import static com.alkemi.arpap.service.FileService.writeFile;
+import com.alkemi.arpap.util.FileService;
+import static com.alkemi.arpap.util.FileService.writeFile;
 import com.alkemi.arpap.service.YahooFinanceApiService;
 import com.alkemi.arpap.service.ZapperApiService;
 import com.fasterxml.jackson.databind.JsonNode;
@@ -14,6 +14,8 @@ import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.List;
 import java.util.TimeZone;
+import java.util.logging.Level;
+import java.util.logging.Logger;
 
 public class Start {
 
@@ -22,37 +24,35 @@ public class Start {
     static ZapperApiService zapperApi;
     static YahooFinanceApiService yahooApi;
     static FileService fs;
-
     static SimpleDateFormat sdf = new SimpleDateFormat("EEE, MMM d, yyyy hh:mm:ss a z");
 
     public static void main(String[] args) throws Exception {
         init();
         runReports();
+
+        /*  still need
+Bitcoin Price growth
+Weighted top 10 crypto price change since Jan
+Real Estate
+Corporate Bonds */
     }
 
     private static void runReports() {
+//        postSlackMessage("ARPAP reports running now");
         try {
-            printCoinGeckoReport();
+//            printCoinGeckoReport();
+//            printCrvCvxReport();
+//            printCurveReport();
+//            printZapperAccountBalancesReport();
+            printYahooFinanceReport();
         } catch (IOException iOException) {
+            Logger.getLogger(Start.class.getName()).log(Level.SEVERE, null, iOException);
+        } catch (Exception ex) {
+            Logger.getLogger(Start.class.getName()).log(Level.SEVERE, null, ex);
         } finally {
             geckoApi.shutdown();
         }
-        try {
-            printCrvCvxReport();
-        } catch (Exception exception) {
-        }
-        try {
-            printCurveReport();
-        } catch (Exception exception) {
-        }
-        try {
-            printZapperAccountBalancesReport();
-        } catch (Exception exception) {
-        }
-        try {
-            printYahooFinanceReport();
-        } catch (Exception exception) {
-        }
+
     }
 
     public static void init() {
@@ -66,10 +66,13 @@ public class Start {
 
     private static void printYahooFinanceReport() throws Exception {
         String report = "printYahooFinanceDetail";
-        final JsonNode balances = yahooApi.getSNP();
-        report += "\r\n" + balances;
-        writeFile("YahooFinanceDetail." + new Date().getTime() + ".raw.txt", report);
-        writeFile("YahooFinanceDetail." + new Date().getTime() + ".report.txt", report);
+        final Double balances = yahooApi.getSNP();
+        report += "\r\n" + "S&P500:" + balances;
+        final Double russel = yahooApi.getRussel2000();
+        report += "\r\n" + "Russel2000:" + russel;
+        final Double goldPriceInUsd = yahooApi.getGold();
+        report += "\r\n" + "goldPriceInUSD:" + goldPriceInUsd;
+        writeFile("YahooFinance." + new Date().getTime() + ".report.txt", report);
     }
 
     private static void printCrvCvxReport() throws Exception {
@@ -88,7 +91,6 @@ public class Start {
         final String balances = zapperApi.getBalances();
         report += "\r\n" + (balances);
         writeFile("ZapperAccountBalances." + new Date().getTime() + ".raw.txt", balances);
-        writeFile("ZapperAccountBalances." + new Date().getTime() + ".report.txt", report);
 
     }
 
@@ -111,7 +113,6 @@ public class Start {
                 report += "\r\n" + (coinInfo.toString());
             }
         }
-        writeFile("CurveDetails." + new Date().getTime() + ".raw.txt", report);
         writeFile("CurveDetails." + new Date().getTime() + ".report.txt", report);
     }
 
@@ -147,7 +148,7 @@ public class Start {
         }
     }
 
-    private static void printCoinGeckoReport() throws IOException {
+    private static void printCoinGeckoReport() throws IOException, Exception {
         String report = "printCoinGeckoDetail";
         for (String id : ids) {
             CoinFullData coinById = null;
@@ -159,8 +160,11 @@ public class Start {
             }
             report += printCoinDetails(coinById);
         }
-        writeFile("CoinGeckoDetail." + new Date().getTime() + ".raw.txt", report);
         writeFile("CoinGeckoDetail." + new Date().getTime() + ".report.txt", report);
+        report = "printCoinGecko";
+        final Double allCryptoMarketCap = geckoApi.getAllCryptoMarketCap();
+        writeFile("AllCryptoMarketCap." + new Date().getTime() + ".report.txt", "allCryptoMarketCapInUSD:" + allCryptoMarketCap);
+
     }
 
     private static String printCoinDetails(CoinFullData ci) {

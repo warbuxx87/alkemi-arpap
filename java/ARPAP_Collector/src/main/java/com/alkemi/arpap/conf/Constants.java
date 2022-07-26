@@ -12,24 +12,30 @@ public class Constants {
     public static final String USDC_CONTRACT_ADDRESS = "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48";
     public static final String DAI_CONTRACT_ADDRESS = "0x6b175474e89094c44da98b954eedeac495271d0f";
     public static final String WBTC_CONTRACT_ADDRESS = "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599";
-    public static final String OLCH_URL = "https://api.coingecko.com/api/v3/coins/{0}/ohlc?vs_currency={1}&days={2}";
+    public static final String COINGECKO_OLCH_URL = "https://api.coingecko.com/api/v3/coins/{0}/ohlc?vs_currency={1}&days={2}";
+    public static final String COINGECKO_GLOBAL_URL = "https://api.coingecko.com/api/v3/global";
+    public static final String COINGECKO__URL = "https://api.coingecko.com/api/v3/global";
+
     public static final String CURVE_POOL_URL = "https://api.curve.fi/api/getPools/ethereum/main";
     public static final String ZAPPER_API_URL = "https://api.zapper.fi/v2/";
-    public static final String YAHOO_FINANCE_API_URL = "https://query2.finance.yahoo.com/v8/finance/chart/%5EGSPC";
+    public static final String YAHOO_FINANCE_API_URL = "https://query2.finance.yahoo.com";
+    public static final String YAHOO_FINANCE_CHART_URL = "/v8/finance/chart/%5E";
+    public static final String YAHOO_FINANCE_GOLD_URL = "/v10/finance/quoteSummary/GC=F?modules=price";
+    public static final String SNP_NAME = "GSPC";
+    public static final String RUSSEL2000_NAME = "RUT";
     public static final String FUND_ADDRESS = "0xe618222a146f6a6e77efddfcabb9b0b8fdd88a93";
     public static final String ZAPPER_PUBLIC_KEY = "0x123ceac83c6d5110671f09e96c0f8076ce4bc839";
     public static final String ZAPPER_API_KEY = "***REMOVED***";
     public static final String CVX_CRV_TOKEN_ADDRESS = "***REMOVED***";
+    public static final String SLACK_ARKANA_TOKEN_ID = "***REMOVED***";
 
     public static final String[] ids = new String[]{
         //"tile-coin aka  XTC ??
 
         // OG crypto
         "bitcoin", "ethereum",
-        
         // Stable Coins
         "usd-coin", "dai", "mim", "true-usd", "neutrino", "usdp", "tether",
-        
         // Altcoins
         "dogecoin"
     };
