@@ -1,0 +1,99 @@
+{
+    "appId": "tokens",
+    "network": "ethereum",
+    "addresses": ["0xe618222a146f6a6e77efddfcabb9b0b8fdd88a93"],
+    "balance": {
+        "deposits": {},
+        "debt": {},
+        "vesting": {},
+        "wallet": {
+            "2616394601": {
+                "key": "2616394601",
+                "appId": "tokens",
+                "address": "0x0000000000000000000000000000000000000000",
+                "network": "ethereum",
+                "balanceUSD": 1056.8695186370996,
+                "metaType": "supplied",
+                "displayProps": {
+                    "label": "ETH",
+                    "secondaryLabel": null,
+                    "tertiaryLabel": null,
+                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x0000000000000000000000000000000000000000.png"],
+                    "stats": [],
+                    "info": [{
+                            "label": {
+                                "type": "string",
+                                "value": "App"
+                            },
+                            "value": {
+                                "type": "string",
+                                "value": "Tokens"
+                            }
+                        }],
+                    "balanceDisplayMode": "default"
+                },
+                "type": "token",
+                "contractType": "app-token",
+                "context": {
+                    "symbol": "ETH",
+                    "balance": 0.6337744028095202,
+                    "decimals": 18,
+                    "balanceRaw": "633774402809520214",
+                    "price": 1667.58
+                },
+                "breakdown": []
+            },
+            "2836648137": {
+                "key": "2836648137",
+                "appId": "tokens",
+                "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+                "network": "ethereum",
+                "balanceUSD": 42761.43749782,
+                "metaType": "supplied",
+                "displayProps": {
+                    "label": "USDC",
+                    "secondaryLabel": null,
+                    "tertiaryLabel": null,
+                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png"],
+                    "stats": [],
+                    "info": [{
+                            "label": {
+                                "type": "string",
+                                "value": "App"
+                            },
+                            "value": {
+                                "type": "string",
+                                "value": "Tokens"
+                            }
+                        }],
+                    "balanceDisplayMode": "default"
+                },
+                "type": "token",
+                "contractType": "app-token",
+                "context": {
+                    "symbol": "USDC",
+                    "balance": 42591.073205,
+                    "decimals": 6,
+                    "balanceRaw": "42591073205",
+                    "price": 1.004
+                },
+                "breakdown": []
+            }
+        },
+        "claimable": {},
+        "locked": {},
+        "nft": {}
+    },
+    "totals": [{
+            "key": "2836648137",
+            "type": "app-token",
+            "network": "ethereum",
+            "balanceUSD": 42761.43749782
+        }, {
+            "key": "2616394601",
+            "type": "app-token",
+            "network": "ethereum",
+            "balanceUSD": 1056.8695186370996
+        }],
+    "errors": []
+}

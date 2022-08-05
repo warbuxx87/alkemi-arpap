@@ -12,7 +12,7 @@
                 "appId": "tokens",
                 "address": "0x0000000000000000000000000000000000000000",
                 "network": "ethereum",
-                "balanceUSD": 941.4999645649456,
+                "balanceUSD": 1095.5293307543284,
                 "metaType": "supplied",
                 "displayProps": {
                     "label": "ETH",
@@ -39,7 +39,7 @@
                     "balance": 0.636669144750063,
                     "decimals": 18,
                     "balanceRaw": "636669144750063022",
-                    "price": 1478.79
+                    "price": 1720.72
                 },
                 "breakdown": []
             },
@@ -85,15 +85,15 @@
         "nft": {}
     },
     "totals": [{
-            "key": "2616394601",
-            "type": "app-token",
-            "network": "ethereum",
-            "balanceUSD": 941.4999645649456
-        }, {
             "key": "2836648137",
             "type": "app-token",
             "network": "ethereum",
             "balanceUSD": 31873.749169262
+        }, {
+            "key": "2616394601",
+            "type": "app-token",
+            "network": "ethereum",
+            "balanceUSD": 1095.5293307543284
         }],
     "errors": []
 }

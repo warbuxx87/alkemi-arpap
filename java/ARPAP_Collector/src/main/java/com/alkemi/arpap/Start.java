@@ -7,12 +7,15 @@ import com.alkemi.arpap.util.FileService;
 import static com.alkemi.arpap.util.FileService.writeFile;
 import com.alkemi.arpap.service.YahooFinanceApiService;
 import com.alkemi.arpap.service.ZapperApiService;
+import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.JsonNode;
+import com.fasterxml.jackson.databind.ObjectMapper;
 import com.litesoftwares.coingecko.domain.Coins.CoinFullData;
 import java.io.IOException;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.List;
+import java.util.Scanner;
 import java.util.TimeZone;
 import java.util.logging.Level;
 import java.util.logging.Logger;
@@ -25,6 +28,7 @@ public class Start {
     static YahooFinanceApiService yahooApi;
     static FileService fs;
     static SimpleDateFormat sdf = new SimpleDateFormat("EEE, MMM d, yyyy hh:mm:ss a z");
+    final static ObjectMapper mapper = new ObjectMapper();
 
     public static void main(String[] args) throws Exception {
         init();
@@ -34,19 +38,23 @@ public class Start {
 Bitcoin Price growth
 Weighted top 10 crypto price change since Jan
 Real Estate
-Corporate Bonds */
+Corporate Bonds
+         */
     }
 
     private static void runReports() {
 //        postSlackMessage("ARPAP reports running now");
+
+        /*
+        still need
+        CHANGES in Sunils metrics (over month).
+         */
         try {
-//            printCoinGeckoReport();
+            printCoinGeckoReport();
 //            printCrvCvxReport();
 //            printCurveReport();
 //            printZapperAccountBalancesReport();
-            printYahooFinanceReport();
-        } catch (IOException iOException) {
-            Logger.getLogger(Start.class.getName()).log(Level.SEVERE, null, iOException);
+//            printYahooFinanceReport();
         } catch (Exception ex) {
             Logger.getLogger(Start.class.getName()).log(Level.SEVERE, null, ex);
         } finally {
@@ -88,9 +96,34 @@ Corporate Bonds */
 
     private static void printZapperAccountBalancesReport() throws Exception {
         String report = "printZapperAccountSummary";
-        final String balances = zapperApi.getBalances();
-        report += "\r\n" + (balances);
-        writeFile("ZapperAccountBalances." + new Date().getTime() + ".raw.txt", balances);
+        final String balancesString = zapperApi.getBalances();
+        final String balances = balancesString;
+        try ( Scanner scanner = new Scanner(balances)) {
+            report += "\r\n" + (String.format("%40s %40s", "Type", "USDValue"));
+            float totalBalance = 0;
+            while (scanner.hasNextLine()) {
+                String line = scanner.nextLine();
+                if (line.startsWith("data:")) {
+                    final String jsonEventString = line.substring(5);
+                    JsonNode json = mapper.readTree(jsonEventString).get("totals");
+                    if (json != null) {
+                        List<JsonNode> totals
+                                = mapper.readValue(json.toString(), new TypeReference<List<JsonNode>>() {
+                                });
+                        for (JsonNode total : totals) {
+                            final Double balance = Double.valueOf(total.get("balanceUSD").toString());
+                            totalBalance += balance;
+                            report += "\r\n" + (String.format("%40s %40f", total.get("type"), balance));
+                        }
+                    } else {
+                        System.out.println("Null Json in Data");
+                    }
+                }
+            }
+            report += "\r\n" + (String.format("%40s %40f", "Total", totalBalance));
+        }
+        writeFile("ZapperAccountBalances." + new Date().getTime() + ".report.txt", report);
+        writeFile("ZapperAccountBalances." + new Date().getTime() + ".raw.txt", balancesString);
 
     }
 
@@ -156,7 +189,6 @@ Corporate Bonds */
                 coinById = geckoApi.getCoinById(id);
             } catch (Exception e) {
                 e.printStackTrace();
-                System.exit(-1);
             }
             report += printCoinDetails(coinById);
         }
