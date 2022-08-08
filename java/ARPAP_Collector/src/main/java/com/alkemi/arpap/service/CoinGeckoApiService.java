@@ -1,6 +1,6 @@
 package com.alkemi.arpap.service;
 
-import com.alkemi.arpap.conf.Constants;
+import static com.alkemi.arpap.conf.Constants.COINGECKO_GLOBAL_URL;
 import static com.alkemi.arpap.util.NetworkingUtil.getStringFromUrl;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.JsonNode;
@@ -19,8 +19,7 @@ public class CoinGeckoApiService extends CoinGeckoApiClientImpl {
     final static ObjectMapper mapper = new ObjectMapper();
 
     public Double getAllCryptoMarketCap() throws Exception {
-        final String format = Constants.COINGECKO_GLOBAL_URL;
-        final String jsonString = getStringFromUrl(format);
+        final String jsonString = getStringFromUrl(COINGECKO_GLOBAL_URL);
         JsonNode json = mapper.readTree(jsonString).get("data").get("total_market_cap").get("usd");
         Double map
                 = mapper.readValue(json.toString(), new TypeReference<Double>() {

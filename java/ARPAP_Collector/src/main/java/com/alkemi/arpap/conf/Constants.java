@@ -32,9 +32,9 @@ public class Constants {
 
     public static final String[] ids = new String[]{
         // OG crypto
-        "bitcoin", "ethereum",
+//        "bitcoin", "ethereum",
         // Stable Coins
         "usd-coin", "dai", "mim", "true-usd", "neutrino", "usdp", "tether",
-        "dola", "pusd", "usdd", "fraxbp", "apeusd", "lusd", "mim"
+        "pusd", "usdd", "pusd", "usdd", "dola-usd", "frax"
     };
 }
