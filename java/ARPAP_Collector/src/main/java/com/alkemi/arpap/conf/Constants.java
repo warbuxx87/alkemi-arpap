@@ -7,7 +7,6 @@ public class Constants {
     public static final int BLOCK_OF_FIRST_DEPOSIT = 11560575;
 
     public static final String DIVIDER = "=======================================================================================";
-    public static final String ALK_COIN_NAME = "alkemi-network-dao-token";
 
     //ETH Addresses
     public static final String ALK_CONTRACT_ADDRESS = "0x6c16119b20fa52600230f074b349da3cb861a7e3";
@@ -40,6 +39,7 @@ public class Constants {
     public static final String ZAPPER_PUBLIC_KEY = "0x123ceac83c6d5110671f09e96c0f8076ce4bc839"; // not used - but free
 
     // Coins
+    public static final String ALK_COIN_NAME = "alkemi-network-dao-token";
     public static final String[] ids = new String[]{
         "usd-coin", "dai", "mim", "true-usd", "neutrino", "paxos-standard",
         "tether", "pusd", "usdd", "dola-usd", "frax"
@@ -47,5 +47,9 @@ public class Constants {
 
     // Curve Pools
     public static final String CURVE_POOL_IDS = "'0','25'";
+
+    // DB
+    public static final String MONGO_DB_NAME = "mongo-alkemi-arpap";
+    public static final String MONGO_URL = "mongodb://localhost:27017";
 
 }

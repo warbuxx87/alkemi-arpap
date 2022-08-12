@@ -17,6 +17,16 @@
             <artifactId>slack-api-client</artifactId>
             <version>1.24.0</version>
         </dependency>
+        <dependency> 
+            <groupId>org.mongodb</groupId> 
+            <artifactId>mongodb-driver-sync</artifactId> 
+            <version>4.7.1</version> 
+        </dependency>
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-simple</artifactId>
+            <version>1.7.30</version>
+        </dependency>
     </dependencies>
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
