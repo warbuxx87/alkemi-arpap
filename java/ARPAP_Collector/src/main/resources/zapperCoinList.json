@@ -1,5 +1,2388 @@
 {
-    "coins": [
-        "***REMOVED***"
-    ]
+    "appId": "convex",
+    "network": "ethereum",
+    "addresses": ["0xe618222a146f6a6e77efddfcabb9b0b8fdd88a93"],
+    "balance": {
+        "deposits": {},
+        "debt": {},
+        "vesting": {},
+        "wallet": {},
+        "claimable": {
+            "2783218538:1184884304:claimable": {
+                "key": "2783218538",
+                "address": "0xd533a949740bb3306d119cc777fa900ba034cd52",
+                "type": "position",
+                "appId": "convex",
+                "balanceUSD": 9.206486314869716,
+                "metaType": null,
+                "network": "ethereum",
+                "contractType": "contract-position",
+                "displayProps": {
+                    "balanceDisplayMode": "underlying",
+                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52.png"],
+                    "label": "CRV",
+                    "secondaryLabel": {
+                        "type": "dollar",
+                        "value": 1.4
+                    },
+                    "tertiaryLabel": null,
+                    "info": [{
+                            "label": {
+                                "type": "string",
+                                "value": "App"
+                            },
+                            "value": {
+                                "type": "string",
+                                "value": "Convex"
+                            }
+                        }],
+                    "stats": []
+                },
+                "breakdown": [{
+                        "key": "1184884304",
+                        "appId": null,
+                        "address": "0xd533a949740bb3306d119cc777fa900ba034cd52",
+                        "network": "ethereum",
+                        "balanceUSD": 9.206486314869716,
+                        "metaType": "claimable",
+                        "type": "token",
+                        "contractType": "base-token",
+                        "breakdown": [],
+                        "context": {
+                            "symbol": "CRV",
+                            "balance": 6.5760616534783685,
+                            "decimals": 18,
+                            "balanceRaw": "6576061653478368757",
+                            "price": 1.4
+                        },
+                        "displayProps": {
+                            "label": "CRV",
+                            "secondaryLabel": {
+                                "type": "dollar",
+                                "value": 1.4
+                            },
+                            "tertiaryLabel": null,
+                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52.png"],
+                            "stats": [],
+                            "info": [],
+                            "balanceDisplayMode": "default"
+                        }
+                    }, {
+                        "key": "2783218538",
+                        "type": "position",
+                        "appId": "convex",
+                        "address": "0x3fe65692bfcd0e6cf84cb1e7d24108e434a7587e",
+                        "metaType": "supplied",
+                        "balanceUSD": 57850.90448521589,
+                        "contractType": "contract-position",
+                        "network": "ethereum",
+                        "displayProps": {
+                            "label": "cvxCRV",
+                            "secondaryLabel": {
+                                "type": "dollar",
+                                "value": 1.36
+                            },
+                            "tertiaryLabel": null,
+                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x62b9c7356a2dc64a1969e19c23e4f579f9810aa7.png"],
+                            "stats": [{
+                                    "label": {
+                                        "type": "string",
+                                        "value": "APR"
+                                    },
+                                    "value": {
+                                        "type": "pct",
+                                        "value": 18.11354392471931
+                                    }
+                                }, {
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Liquidity"
+                                    },
+                                    "value": {
+                                        "type": "dollar",
+                                        "value": 288416191.66149
+                                    }
+                                }],
+                            "info": [{
+                                    "label": {
+                                        "type": "string",
+                                        "value": "App"
+                                    },
+                                    "value": {
+                                        "type": "string",
+                                        "value": "Convex"
+                                    }
+                                }],
+                            "balanceDisplayMode": "default"
+                        },
+                        "breakdown": [{
+                                "key": "2731453312",
+                                "appId": null,
+                                "address": "0x62b9c7356a2dc64a1969e19c23e4f579f9810aa7",
+                                "network": "ethereum",
+                                "balanceUSD": 57834.65870630748,
+                                "metaType": "supplied",
+                                "type": "token",
+                                "contractType": "base-token",
+                                "breakdown": [],
+                                "context": {
+                                    "symbol": "cvxCRV",
+                                    "balance": 42525.48434287314,
+                                    "decimals": 18,
+                                    "balanceRaw": "42525484342873143819446",
+                                    "price": 1.36
+                                },
+                                "displayProps": {
+                                    "label": "cvxCRV",
+                                    "secondaryLabel": {
+                                        "type": "dollar",
+                                        "value": 1.36
+                                    },
+                                    "tertiaryLabel": null,
+                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x62b9c7356a2dc64a1969e19c23e4f579f9810aa7.png"],
+                                    "stats": [],
+                                    "info": [],
+                                    "balanceDisplayMode": "default"
+                                }
+                            }]
+                    }]
+            },
+            "2783218538:1576911199:claimable": {
+                "key": "2783218538",
+                "address": "0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b",
+                "type": "position",
+                "appId": "convex",
+                "balanceUSD": 3.1928039969012394,
+                "metaType": null,
+                "network": "ethereum",
+                "contractType": "contract-position",
+                "displayProps": {
+                    "balanceDisplayMode": "underlying",
+                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b.png"],
+                    "label": "CVX",
+                    "secondaryLabel": {
+                        "type": "dollar",
+                        "value": 7.65
+                    },
+                    "tertiaryLabel": null,
+                    "info": [{
+                            "label": {
+                                "type": "string",
+                                "value": "App"
+                            },
+                            "value": {
+                                "type": "string",
+                                "value": "Convex"
+                            }
+                        }],
+                    "stats": []
+                },
+                "breakdown": [{
+                        "key": "1576911199",
+                        "appId": null,
+                        "address": "0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b",
+                        "network": "ethereum",
+                        "balanceUSD": 3.1928039969012394,
+                        "metaType": "claimable",
+                        "type": "token",
+                        "contractType": "base-token",
+                        "breakdown": [],
+                        "context": {
+                            "symbol": "CVX",
+                            "balance": 0.41735999959493325,
+                            "decimals": 18,
+                            "balanceRaw": "417359999594933268",
+                            "price": 7.65
+                        },
+                        "displayProps": {
+                            "label": "CVX",
+                            "secondaryLabel": {
+                                "type": "dollar",
+                                "value": 7.65
+                            },
+                            "tertiaryLabel": null,
+                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b.png"],
+                            "stats": [],
+                            "info": [],
+                            "balanceDisplayMode": "default"
+                        }
+                    }, {
+                        "key": "2783218538",
+                        "type": "position",
+                        "appId": "convex",
+                        "address": "0x3fe65692bfcd0e6cf84cb1e7d24108e434a7587e",
+                        "metaType": "supplied",
+                        "balanceUSD": 57850.90448521589,
+                        "contractType": "contract-position",
+                        "network": "ethereum",
+                        "displayProps": {
+                            "label": "cvxCRV",
+                            "secondaryLabel": {
+                                "type": "dollar",
+                                "value": 1.36
+                            },
+                            "tertiaryLabel": null,
+                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x62b9c7356a2dc64a1969e19c23e4f579f9810aa7.png"],
+                            "stats": [{
+                                    "label": {
+                                        "type": "string",
+                                        "value": "APR"
+                                    },
+                                    "value": {
+                                        "type": "pct",
+                                        "value": 18.11354392471931
+                                    }
+                                }, {
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Liquidity"
+                                    },
+                                    "value": {
+                                        "type": "dollar",
+                                        "value": 288416191.66149
+                                    }
+                                }],
+                            "info": [{
+                                    "label": {
+                                        "type": "string",
+                                        "value": "App"
+                                    },
+                                    "value": {
+                                        "type": "string",
+                                        "value": "Convex"
+                                    }
+                                }],
+                            "balanceDisplayMode": "default"
+                        },
+                        "breakdown": [{
+                                "key": "2731453312",
+                                "appId": null,
+                                "address": "0x62b9c7356a2dc64a1969e19c23e4f579f9810aa7",
+                                "network": "ethereum",
+                                "balanceUSD": 57834.65870630748,
+                                "metaType": "supplied",
+                                "type": "token",
+                                "contractType": "base-token",
+                                "breakdown": [],
+                                "context": {
+                                    "symbol": "cvxCRV",
+                                    "balance": 42525.48434287314,
+                                    "decimals": 18,
+                                    "balanceRaw": "42525484342873143819446",
+                                    "price": 1.36
+                                },
+                                "displayProps": {
+                                    "label": "cvxCRV",
+                                    "secondaryLabel": {
+                                        "type": "dollar",
+                                        "value": 1.36
+                                    },
+                                    "tertiaryLabel": null,
+                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x62b9c7356a2dc64a1969e19c23e4f579f9810aa7.png"],
+                                    "stats": [],
+                                    "info": [],
+                                    "balanceDisplayMode": "default"
+                                }
+                            }]
+                    }]
+            },
+            "2783218538:3332652496:claimable": {
+                "key": "2783218538",
+                "address": "0x6c3f90f043a72fa612cbac8115ee7e52bde6e490",
+                "type": "position",
+                "appId": "convex",
+                "balanceUSD": 3.8464885966480384,
+                "metaType": null,
+                "network": "ethereum",
+                "contractType": "contract-position",
+                "displayProps": {
+                    "balanceDisplayMode": "underlying",
+                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                    "label": "DAI / USDC / USDT",
+                    "secondaryLabel": {
+                        "type": "string",
+                        "value": "40% / 38% / 21%"
+                    },
+                    "tertiaryLabel": null,
+                    "info": [{
+                            "label": {
+                                "type": "string",
+                                "value": "App"
+                            },
+                            "value": {
+                                "type": "string",
+                                "value": "Convex"
+                            }
+                        }],
+                    "stats": []
+                },
+                "breakdown": [{
+                        "key": "3332652496",
+                        "appId": "curve",
+                        "address": "0x6c3f90f043a72fa612cbac8115ee7e52bde6e490",
+                        "network": "ethereum",
+                        "balanceUSD": 3.8464885966480384,
+                        "metaType": "claimable",
+                        "displayProps": {
+                            "label": "DAI / USDC / USDT",
+                            "secondaryLabel": {
+                                "type": "string",
+                                "value": "40% / 38% / 21%"
+                            },
+                            "tertiaryLabel": null,
+                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                            "stats": [{
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Liquidity"
+                                    },
+                                    "value": {
+                                        "type": "dollar",
+                                        "value": 987469224.7679334
+                                    }
+                                }, {
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Supply"
+                                    },
+                                    "value": {
+                                        "type": "number",
+                                        "value": 964017359.6154884
+                                    }
+                                }, {
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Volume"
+                                    },
+                                    "value": {
+                                        "type": "dollar",
+                                        "value": 104357256.63785174
+                                    }
+                                }, {
+                                    "label": {
+                                        "type": "string",
+                                        "value": "APY"
+                                    },
+                                    "value": {
+                                        "type": "pct",
+                                        "value": 0.21967582251025686
+                                    }
+                                }, {
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Fee"
+                                    },
+                                    "value": {
+                                        "type": "pct",
+                                        "value": 0.0001
+                                    }
+                                }, {
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Ratio"
+                                    },
+                                    "value": {
+                                        "type": "string",
+                                        "value": "40% / 38% / 21%"
+                                    }
+                                }, {
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Share"
+                                    },
+                                    "value": {
+                                        "type": "pct",
+                                        "value": 3.8969308520619954e-7
+                                    }
+                                }],
+                            "info": [{
+                                    "label": {
+                                        "type": "string",
+                                        "value": "App"
+                                    },
+                                    "value": {
+                                        "type": "string",
+                                        "value": "Curve"
+                                    }
+                                }],
+                            "balanceDisplayMode": "default"
+                        },
+                        "type": "token",
+                        "contractType": "app-token",
+                        "context": {
+                            "symbol": "3Crv",
+                            "balance": 3.7567089906089404,
+                            "decimals": 18,
+                            "balanceRaw": "3756708990608940364",
+                            "price": 1.023898472376628
+                        },
+                        "breakdown": [{
+                                "key": "2954542554",
+                                "appId": null,
+                                "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
+                                "network": "ethereum",
+                                "balanceUSD": 1.543617038851561,
+                                "metaType": "supplied",
+                                "type": "token",
+                                "contractType": "base-token",
+                                "breakdown": [],
+                                "context": {
+                                    "symbol": "DAI",
+                                    "balance": 1.5390000387353553,
+                                    "decimals": 18,
+                                    "balanceRaw": "1539000038735355409",
+                                    "price": 1.003
+                                },
+                                "displayProps": {
+                                    "label": "DAI",
+                                    "secondaryLabel": {
+                                        "type": "dollar",
+                                        "value": 1.003
+                                    },
+                                    "tertiaryLabel": null,
+                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png"],
+                                    "stats": [],
+                                    "info": [],
+                                    "balanceDisplayMode": "default"
+                                }
+                            }, {
+                                "key": "1737803529",
+                                "appId": null,
+                                "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+                                "network": "ethereum",
+                                "balanceUSD": 1.4657386259999998,
+                                "metaType": "supplied",
+                                "type": "token",
+                                "contractType": "base-token",
+                                "breakdown": [],
+                                "context": {
+                                    "symbol": "USDC",
+                                    "balance": 1.462813,
+                                    "decimals": 6,
+                                    "balanceRaw": "1462813",
+                                    "price": 1.002
+                                },
+                                "displayProps": {
+                                    "label": "USDC",
+                                    "secondaryLabel": {
+                                        "type": "dollar",
+                                        "value": 1.002
+                                    },
+                                    "tertiaryLabel": null,
+                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png"],
+                                    "stats": [],
+                                    "info": [],
+                                    "balanceDisplayMode": "default"
+                                }
+                            }, {
+                                "key": "1734821010",
+                                "appId": null,
+                                "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+                                "network": "ethereum",
+                                "balanceUSD": 0.838743138,
+                                "metaType": "supplied",
+                                "type": "token",
+                                "contractType": "base-token",
+                                "breakdown": [],
+                                "context": {
+                                    "symbol": "USDT",
+                                    "balance": 0.837069,
+                                    "decimals": 6,
+                                    "balanceRaw": "837069",
+                                    "price": 1.002
+                                },
+                                "displayProps": {
+                                    "label": "USDT",
+                                    "secondaryLabel": {
+                                        "type": "dollar",
+                                        "value": 1.002
+                                    },
+                                    "tertiaryLabel": null,
+                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                                    "stats": [],
+                                    "info": [],
+                                    "balanceDisplayMode": "default"
+                                }
+                            }]
+                    }, {
+                        "key": "2783218538",
+                        "type": "position",
+                        "appId": "convex",
+                        "address": "0x3fe65692bfcd0e6cf84cb1e7d24108e434a7587e",
+                        "metaType": "supplied",
+                        "balanceUSD": 57850.90448521589,
+                        "contractType": "contract-position",
+                        "network": "ethereum",
+                        "displayProps": {
+                            "label": "cvxCRV",
+                            "secondaryLabel": {
+                                "type": "dollar",
+                                "value": 1.36
+                            },
+                            "tertiaryLabel": null,
+                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x62b9c7356a2dc64a1969e19c23e4f579f9810aa7.png"],
+                            "stats": [{
+                                    "label": {
+                                        "type": "string",
+                                        "value": "APR"
+                                    },
+                                    "value": {
+                                        "type": "pct",
+                                        "value": 18.11354392471931
+                                    }
+                                }, {
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Liquidity"
+                                    },
+                                    "value": {
+                                        "type": "dollar",
+                                        "value": 288416191.66149
+                                    }
+                                }],
+                            "info": [{
+                                    "label": {
+                                        "type": "string",
+                                        "value": "App"
+                                    },
+                                    "value": {
+                                        "type": "string",
+                                        "value": "Convex"
+                                    }
+                                }],
+                            "balanceDisplayMode": "default"
+                        },
+                        "breakdown": [{
+                                "key": "2731453312",
+                                "appId": null,
+                                "address": "0x62b9c7356a2dc64a1969e19c23e4f579f9810aa7",
+                                "network": "ethereum",
+                                "balanceUSD": 57834.65870630748,
+                                "metaType": "supplied",
+                                "type": "token",
+                                "contractType": "base-token",
+                                "breakdown": [],
+                                "context": {
+                                    "symbol": "cvxCRV",
+                                    "balance": 42525.48434287314,
+                                    "decimals": 18,
+                                    "balanceRaw": "42525484342873143819446",
+                                    "price": 1.36
+                                },
+                                "displayProps": {
+                                    "label": "cvxCRV",
+                                    "secondaryLabel": {
+                                        "type": "dollar",
+                                        "value": 1.36
+                                    },
+                                    "tertiaryLabel": null,
+                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x62b9c7356a2dc64a1969e19c23e4f579f9810aa7.png"],
+                                    "stats": [],
+                                    "info": [],
+                                    "balanceDisplayMode": "default"
+                                }
+                            }]
+                    }]
+            },
+            "2205699740:1184884304:claimable": {
+                "key": "2205699740",
+                "address": "0xd533a949740bb3306d119cc777fa900ba034cd52",
+                "type": "position",
+                "appId": "convex",
+                "balanceUSD": 507.0027571949062,
+                "metaType": null,
+                "network": "ethereum",
+                "contractType": "contract-position",
+                "displayProps": {
+                    "balanceDisplayMode": "underlying",
+                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52.png"],
+                    "label": "CRV",
+                    "secondaryLabel": {
+                        "type": "dollar",
+                        "value": 1.4
+                    },
+                    "tertiaryLabel": null,
+                    "info": [{
+                            "label": {
+                                "type": "string",
+                                "value": "App"
+                            },
+                            "value": {
+                                "type": "string",
+                                "value": "Convex"
+                            }
+                        }],
+                    "stats": []
+                },
+                "breakdown": [{
+                        "key": "1184884304",
+                        "appId": null,
+                        "address": "0xd533a949740bb3306d119cc777fa900ba034cd52",
+                        "network": "ethereum",
+                        "balanceUSD": 507.0027571949062,
+                        "metaType": "claimable",
+                        "type": "token",
+                        "contractType": "base-token",
+                        "breakdown": [],
+                        "context": {
+                            "symbol": "CRV",
+                            "balance": 362.1448265677902,
+                            "decimals": 18,
+                            "balanceRaw": "362144826567790162095",
+                            "price": 1.4
+                        },
+                        "displayProps": {
+                            "label": "CRV",
+                            "secondaryLabel": {
+                                "type": "dollar",
+                                "value": 1.4
+                            },
+                            "tertiaryLabel": null,
+                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52.png"],
+                            "stats": [],
+                            "info": [],
+                            "balanceDisplayMode": "default"
+                        }
+                    }, {
+                        "key": "2205699740",
+                        "type": "position",
+                        "appId": "convex",
+                        "address": "0x4a2631d090e8b40bBDe245e687BF09e5e534A239",
+                        "metaType": "supplied",
+                        "balanceUSD": 2624733.614845819,
+                        "contractType": "contract-position",
+                        "network": "ethereum",
+                        "displayProps": {
+                            "label": "USDN / DAI / USDC / USDT",
+                            "secondaryLabel": {
+                                "type": "dollar",
+                                "value": 1.0557945843211585
+                            },
+                            "tertiaryLabel": null,
+                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x674c6ad92fd080e4004b2312b45f796a192d27a0.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                            "stats": [{
+                                    "label": {
+                                        "type": "string",
+                                        "value": "APR"
+                                    },
+                                    "value": {
+                                        "type": "pct",
+                                        "value": 16.911552831991862
+                                    }
+                                }, {
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Liquidity"
+                                    },
+                                    "value": {
+                                        "type": "dollar",
+                                        "value": 21612297.849123623
+                                    }
+                                }],
+                            "info": [{
+                                    "label": {
+                                        "type": "string",
+                                        "value": "App"
+                                    },
+                                    "value": {
+                                        "type": "string",
+                                        "value": "Convex"
+                                    }
+                                }],
+                            "balanceDisplayMode": "default"
+                        },
+                        "breakdown": [{
+                                "key": "3069723179",
+                                "appId": "convex",
+                                "address": "0x3689f325e88c2363274e5f3d44b6dab8f9e1f524",
+                                "network": "ethereum",
+                                "balanceUSD": 2624050.783832952,
+                                "metaType": "supplied",
+                                "displayProps": {
+                                    "label": "USDN / DAI / USDC / USDT",
+                                    "secondaryLabel": {
+                                        "type": "dollar",
+                                        "value": 1.0557945843211585
+                                    },
+                                    "tertiaryLabel": null,
+                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x674c6ad92fd080e4004b2312b45f796a192d27a0.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                                    "stats": [{
+                                            "label": {
+                                                "type": "string",
+                                                "value": "Liquidity"
+                                            },
+                                            "value": {
+                                                "type": "dollar",
+                                                "value": 21612297.849123623
+                                            }
+                                        }, {
+                                            "label": {
+                                                "type": "string",
+                                                "value": "Share"
+                                            },
+                                            "value": {
+                                                "type": "pct",
+                                                "value": 12.141470574538454
+                                            }
+                                        }],
+                                    "info": [{
+                                            "label": {
+                                                "type": "string",
+                                                "value": "App"
+                                            },
+                                            "value": {
+                                                "type": "string",
+                                                "value": "Convex"
+                                            }
+                                        }],
+                                    "balanceDisplayMode": "default"
+                                },
+                                "type": "token",
+                                "contractType": "app-token",
+                                "context": {
+                                    "symbol": "cvxusdn3CRV",
+                                    "balance": 2485380.037746766,
+                                    "decimals": 18,
+                                    "balanceRaw": "2485380037746766086129299",
+                                    "price": 1.0557945843211585
+                                },
+                                "breakdown": [{
+                                        "key": "774872201",
+                                        "appId": "curve",
+                                        "address": "0x4f3e8f405cf5afc05d68142f3783bdfe13811522",
+                                        "network": "ethereum",
+                                        "balanceUSD": 2624050.783832952,
+                                        "metaType": "supplied",
+                                        "displayProps": {
+                                            "label": "USDN / DAI / USDC / USDT",
+                                            "secondaryLabel": {
+                                                "type": "string",
+                                                "value": "73% / 26%"
+                                            },
+                                            "tertiaryLabel": null,
+                                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x674c6ad92fd080e4004b2312b45f796a192d27a0.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                                            "stats": [{
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "Liquidity"
+                                                    },
+                                                    "value": {
+                                                        "type": "dollar",
+                                                        "value": 25011163.87593538
+                                                    }
+                                                }, {
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "Supply"
+                                                    },
+                                                    "value": {
+                                                        "type": "number",
+                                                        "value": 23619754.494336132
+                                                    }
+                                                }, {
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "Volume"
+                                                    },
+                                                    "value": {
+                                                        "type": "dollar",
+                                                        "value": 8162.683791281868
+                                                    }
+                                                }, {
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "APY"
+                                                    },
+                                                    "value": {
+                                                        "type": "pct",
+                                                        "value": 0.06834065369238917
+                                                    }
+                                                }, {
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "Fee"
+                                                    },
+                                                    "value": {
+                                                        "type": "pct",
+                                                        "value": 0.0004
+                                                    }
+                                                }, {
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "Ratio"
+                                                    },
+                                                    "value": {
+                                                        "type": "string",
+                                                        "value": "73% / 26%"
+                                                    }
+                                                }, {
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "Share"
+                                                    },
+                                                    "value": {
+                                                        "type": "pct",
+                                                        "value": 10.522463467360529
+                                                    }
+                                                }],
+                                            "info": [{
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "App"
+                                                    },
+                                                    "value": {
+                                                        "type": "string",
+                                                        "value": "Curve"
+                                                    }
+                                                }],
+                                            "balanceDisplayMode": "default"
+                                        },
+                                        "type": "token",
+                                        "contractType": "app-token",
+                                        "context": {
+                                            "symbol": "usdn3CRV",
+                                            "balance": 2485380.037746766,
+                                            "decimals": 18,
+                                            "balanceRaw": "2485380037746766086129299",
+                                            "price": 1.0557945843211585
+                                        },
+                                        "breakdown": [{
+                                                "key": "2932508538",
+                                                "appId": null,
+                                                "address": "0x674c6ad92fd080e4004b2312b45f796a192d27a0",
+                                                "network": "ethereum",
+                                                "balanceUSD": 1926275.2819383505,
+                                                "metaType": "supplied",
+                                                "type": "token",
+                                                "contractType": "base-token",
+                                                "breakdown": [],
+                                                "context": {
+                                                    "symbol": "USDN",
+                                                    "balance": 1939697.99204329,
+                                                    "decimals": 18,
+                                                    "balanceRaw": "1939697992043290014402951",
+                                                    "price": 0.99308
+                                                },
+                                                "displayProps": {
+                                                    "label": "USDN",
+                                                    "secondaryLabel": {
+                                                        "type": "dollar",
+                                                        "value": 0.99308
+                                                    },
+                                                    "tertiaryLabel": null,
+                                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x674c6ad92fd080e4004b2312b45f796a192d27a0.png"],
+                                                    "stats": [],
+                                                    "info": [],
+                                                    "balanceDisplayMode": "default"
+                                                }
+                                            }, {
+                                                "key": "1683546413",
+                                                "appId": "curve",
+                                                "address": "0x6c3f90f043a72fa612cbac8115ee7e52bde6e490",
+                                                "network": "ethereum",
+                                                "balanceUSD": 705515.2996686236,
+                                                "metaType": "supplied",
+                                                "displayProps": {
+                                                    "label": "DAI / USDC / USDT",
+                                                    "secondaryLabel": {
+                                                        "type": "string",
+                                                        "value": "40% / 38% / 21%"
+                                                    },
+                                                    "tertiaryLabel": null,
+                                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                                                    "stats": [{
+                                                            "label": {
+                                                                "type": "string",
+                                                                "value": "Liquidity"
+                                                            },
+                                                            "value": {
+                                                                "type": "dollar",
+                                                                "value": 987469224.7679334
+                                                            }
+                                                        }, {
+                                                            "label": {
+                                                                "type": "string",
+                                                                "value": "Supply"
+                                                            },
+                                                            "value": {
+                                                                "type": "number",
+                                                                "value": 964017359.6154884
+                                                            }
+                                                        }, {
+                                                            "label": {
+                                                                "type": "string",
+                                                                "value": "Volume"
+                                                            },
+                                                            "value": {
+                                                                "type": "dollar",
+                                                                "value": 104357256.63785174
+                                                            }
+                                                        }, {
+                                                            "label": {
+                                                                "type": "string",
+                                                                "value": "APY"
+                                                            },
+                                                            "value": {
+                                                                "type": "pct",
+                                                                "value": 0.21967582251025686
+                                                            }
+                                                        }, {
+                                                            "label": {
+                                                                "type": "string",
+                                                                "value": "Fee"
+                                                            },
+                                                            "value": {
+                                                                "type": "pct",
+                                                                "value": 0.0001
+                                                            }
+                                                        }, {
+                                                            "label": {
+                                                                "type": "string",
+                                                                "value": "Ratio"
+                                                            },
+                                                            "value": {
+                                                                "type": "string",
+                                                                "value": "40% / 38% / 21%"
+                                                            }
+                                                        }, {
+                                                            "label": {
+                                                                "type": "string",
+                                                                "value": "Share"
+                                                            },
+                                                            "value": {
+                                                                "type": "pct",
+                                                                "value": 0.0714767317983549
+                                                            }
+                                                        }],
+                                                    "info": [{
+                                                            "label": {
+                                                                "type": "string",
+                                                                "value": "App"
+                                                            },
+                                                            "value": {
+                                                                "type": "string",
+                                                                "value": "Curve"
+                                                            }
+                                                        }],
+                                                    "balanceDisplayMode": "default"
+                                                },
+                                                "type": "token",
+                                                "contractType": "app-token",
+                                                "context": {
+                                                    "symbol": "3Crv",
+                                                    "balance": 689048.1026219451,
+                                                    "decimals": 18,
+                                                    "balanceRaw": "689048102621945051320830",
+                                                    "price": 1.023898472376628
+                                                },
+                                                "breakdown": [{
+                                                        "key": "2954542554",
+                                                        "appId": null,
+                                                        "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
+                                                        "network": "ethereum",
+                                                        "balanceUSD": 283127.1718023509,
+                                                        "metaType": "supplied",
+                                                        "type": "token",
+                                                        "contractType": "base-token",
+                                                        "breakdown": [],
+                                                        "context": {
+                                                            "symbol": "DAI",
+                                                            "balance": 282280.33080992114,
+                                                            "decimals": 18,
+                                                            "balanceRaw": "282280330809921131409991",
+                                                            "price": 1.003
+                                                        },
+                                                        "displayProps": {
+                                                            "label": "DAI",
+                                                            "secondaryLabel": {
+                                                                "type": "dollar",
+                                                                "value": 1.003
+                                                            },
+                                                            "tertiaryLabel": null,
+                                                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png"],
+                                                            "stats": [],
+                                                            "info": [],
+                                                            "balanceDisplayMode": "default"
+                                                        }
+                                                    }, {
+                                                        "key": "1737803529",
+                                                        "appId": null,
+                                                        "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+                                                        "network": "ethereum",
+                                                        "balanceUSD": 268842.942445572,
+                                                        "metaType": "supplied",
+                                                        "type": "token",
+                                                        "contractType": "base-token",
+                                                        "breakdown": [],
+                                                        "context": {
+                                                            "symbol": "USDC",
+                                                            "balance": 268306.329786,
+                                                            "decimals": 6,
+                                                            "balanceRaw": "268306329786",
+                                                            "price": 1.002
+                                                        },
+                                                        "displayProps": {
+                                                            "label": "USDC",
+                                                            "secondaryLabel": {
+                                                                "type": "dollar",
+                                                                "value": 1.002
+                                                            },
+                                                            "tertiaryLabel": null,
+                                                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png"],
+                                                            "stats": [],
+                                                            "info": [],
+                                                            "balanceDisplayMode": "default"
+                                                        }
+                                                    }, {
+                                                        "key": "1734821010",
+                                                        "appId": null,
+                                                        "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+                                                        "network": "ethereum",
+                                                        "balanceUSD": 153840.615130068,
+                                                        "metaType": "supplied",
+                                                        "type": "token",
+                                                        "contractType": "base-token",
+                                                        "breakdown": [],
+                                                        "context": {
+                                                            "symbol": "USDT",
+                                                            "balance": 153533.548034,
+                                                            "decimals": 6,
+                                                            "balanceRaw": "153533548034",
+                                                            "price": 1.002
+                                                        },
+                                                        "displayProps": {
+                                                            "label": "USDT",
+                                                            "secondaryLabel": {
+                                                                "type": "dollar",
+                                                                "value": 1.002
+                                                            },
+                                                            "tertiaryLabel": null,
+                                                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                                                            "stats": [],
+                                                            "info": [],
+                                                            "balanceDisplayMode": "default"
+                                                        }
+                                                    }]
+                                            }]
+                                    }]
+                            }]
+                    }]
+            },
+            "2205699740:1576911199:claimable": {
+                "key": "2205699740",
+                "address": "0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b",
+                "type": "position",
+                "appId": "convex",
+                "balanceUSD": 175.82825567201778,
+                "metaType": null,
+                "network": "ethereum",
+                "contractType": "contract-position",
+                "displayProps": {
+                    "balanceDisplayMode": "underlying",
+                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b.png"],
+                    "label": "CVX",
+                    "secondaryLabel": {
+                        "type": "dollar",
+                        "value": 7.65
+                    },
+                    "tertiaryLabel": null,
+                    "info": [{
+                            "label": {
+                                "type": "string",
+                                "value": "App"
+                            },
+                            "value": {
+                                "type": "string",
+                                "value": "Convex"
+                            }
+                        }],
+                    "stats": []
+                },
+                "breakdown": [{
+                        "key": "1576911199",
+                        "appId": null,
+                        "address": "0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b",
+                        "network": "ethereum",
+                        "balanceUSD": 175.82825567201778,
+                        "metaType": "claimable",
+                        "type": "token",
+                        "contractType": "base-token",
+                        "breakdown": [],
+                        "context": {
+                            "symbol": "CVX",
+                            "balance": 22.984085708760492,
+                            "decimals": 18,
+                            "balanceRaw": "22984085708760494189",
+                            "price": 7.65
+                        },
+                        "displayProps": {
+                            "label": "CVX",
+                            "secondaryLabel": {
+                                "type": "dollar",
+                                "value": 7.65
+                            },
+                            "tertiaryLabel": null,
+                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b.png"],
+                            "stats": [],
+                            "info": [],
+                            "balanceDisplayMode": "default"
+                        }
+                    }, {
+                        "key": "2205699740",
+                        "type": "position",
+                        "appId": "convex",
+                        "address": "0x4a2631d090e8b40bBDe245e687BF09e5e534A239",
+                        "metaType": "supplied",
+                        "balanceUSD": 2624733.614845819,
+                        "contractType": "contract-position",
+                        "network": "ethereum",
+                        "displayProps": {
+                            "label": "USDN / DAI / USDC / USDT",
+                            "secondaryLabel": {
+                                "type": "dollar",
+                                "value": 1.0557945843211585
+                            },
+                            "tertiaryLabel": null,
+                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x674c6ad92fd080e4004b2312b45f796a192d27a0.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                            "stats": [{
+                                    "label": {
+                                        "type": "string",
+                                        "value": "APR"
+                                    },
+                                    "value": {
+                                        "type": "pct",
+                                        "value": 16.911552831991862
+                                    }
+                                }, {
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Liquidity"
+                                    },
+                                    "value": {
+                                        "type": "dollar",
+                                        "value": 21612297.849123623
+                                    }
+                                }],
+                            "info": [{
+                                    "label": {
+                                        "type": "string",
+                                        "value": "App"
+                                    },
+                                    "value": {
+                                        "type": "string",
+                                        "value": "Convex"
+                                    }
+                                }],
+                            "balanceDisplayMode": "default"
+                        },
+                        "breakdown": [{
+                                "key": "3069723179",
+                                "appId": "convex",
+                                "address": "0x3689f325e88c2363274e5f3d44b6dab8f9e1f524",
+                                "network": "ethereum",
+                                "balanceUSD": 2624050.783832952,
+                                "metaType": "supplied",
+                                "displayProps": {
+                                    "label": "USDN / DAI / USDC / USDT",
+                                    "secondaryLabel": {
+                                        "type": "dollar",
+                                        "value": 1.0557945843211585
+                                    },
+                                    "tertiaryLabel": null,
+                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x674c6ad92fd080e4004b2312b45f796a192d27a0.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                                    "stats": [{
+                                            "label": {
+                                                "type": "string",
+                                                "value": "Liquidity"
+                                            },
+                                            "value": {
+                                                "type": "dollar",
+                                                "value": 21612297.849123623
+                                            }
+                                        }, {
+                                            "label": {
+                                                "type": "string",
+                                                "value": "Share"
+                                            },
+                                            "value": {
+                                                "type": "pct",
+                                                "value": 12.141470574538454
+                                            }
+                                        }],
+                                    "info": [{
+                                            "label": {
+                                                "type": "string",
+                                                "value": "App"
+                                            },
+                                            "value": {
+                                                "type": "string",
+                                                "value": "Convex"
+                                            }
+                                        }],
+                                    "balanceDisplayMode": "default"
+                                },
+                                "type": "token",
+                                "contractType": "app-token",
+                                "context": {
+                                    "symbol": "cvxusdn3CRV",
+                                    "balance": 2485380.037746766,
+                                    "decimals": 18,
+                                    "balanceRaw": "2485380037746766086129299",
+                                    "price": 1.0557945843211585
+                                },
+                                "breakdown": [{
+                                        "key": "774872201",
+                                        "appId": "curve",
+                                        "address": "0x4f3e8f405cf5afc05d68142f3783bdfe13811522",
+                                        "network": "ethereum",
+                                        "balanceUSD": 2624050.783832952,
+                                        "metaType": "supplied",
+                                        "displayProps": {
+                                            "label": "USDN / DAI / USDC / USDT",
+                                            "secondaryLabel": {
+                                                "type": "string",
+                                                "value": "73% / 26%"
+                                            },
+                                            "tertiaryLabel": null,
+                                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x674c6ad92fd080e4004b2312b45f796a192d27a0.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                                            "stats": [{
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "Liquidity"
+                                                    },
+                                                    "value": {
+                                                        "type": "dollar",
+                                                        "value": 25011163.87593538
+                                                    }
+                                                }, {
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "Supply"
+                                                    },
+                                                    "value": {
+                                                        "type": "number",
+                                                        "value": 23619754.494336132
+                                                    }
+                                                }, {
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "Volume"
+                                                    },
+                                                    "value": {
+                                                        "type": "dollar",
+                                                        "value": 8162.683791281868
+                                                    }
+                                                }, {
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "APY"
+                                                    },
+                                                    "value": {
+                                                        "type": "pct",
+                                                        "value": 0.06834065369238917
+                                                    }
+                                                }, {
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "Fee"
+                                                    },
+                                                    "value": {
+                                                        "type": "pct",
+                                                        "value": 0.0004
+                                                    }
+                                                }, {
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "Ratio"
+                                                    },
+                                                    "value": {
+                                                        "type": "string",
+                                                        "value": "73% / 26%"
+                                                    }
+                                                }, {
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "Share"
+                                                    },
+                                                    "value": {
+                                                        "type": "pct",
+                                                        "value": 10.522463467360529
+                                                    }
+                                                }],
+                                            "info": [{
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "App"
+                                                    },
+                                                    "value": {
+                                                        "type": "string",
+                                                        "value": "Curve"
+                                                    }
+                                                }],
+                                            "balanceDisplayMode": "default"
+                                        },
+                                        "type": "token",
+                                        "contractType": "app-token",
+                                        "context": {
+                                            "symbol": "usdn3CRV",
+                                            "balance": 2485380.037746766,
+                                            "decimals": 18,
+                                            "balanceRaw": "2485380037746766086129299",
+                                            "price": 1.0557945843211585
+                                        },
+                                        "breakdown": [{
+                                                "key": "2932508538",
+                                                "appId": null,
+                                                "address": "0x674c6ad92fd080e4004b2312b45f796a192d27a0",
+                                                "network": "ethereum",
+                                                "balanceUSD": 1926275.2819383505,
+                                                "metaType": "supplied",
+                                                "type": "token",
+                                                "contractType": "base-token",
+                                                "breakdown": [],
+                                                "context": {
+                                                    "symbol": "USDN",
+                                                    "balance": 1939697.99204329,
+                                                    "decimals": 18,
+                                                    "balanceRaw": "1939697992043290014402951",
+                                                    "price": 0.99308
+                                                },
+                                                "displayProps": {
+                                                    "label": "USDN",
+                                                    "secondaryLabel": {
+                                                        "type": "dollar",
+                                                        "value": 0.99308
+                                                    },
+                                                    "tertiaryLabel": null,
+                                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x674c6ad92fd080e4004b2312b45f796a192d27a0.png"],
+                                                    "stats": [],
+                                                    "info": [],
+                                                    "balanceDisplayMode": "default"
+                                                }
+                                            }, {
+                                                "key": "1683546413",
+                                                "appId": "curve",
+                                                "address": "0x6c3f90f043a72fa612cbac8115ee7e52bde6e490",
+                                                "network": "ethereum",
+                                                "balanceUSD": 705515.2996686236,
+                                                "metaType": "supplied",
+                                                "displayProps": {
+                                                    "label": "DAI / USDC / USDT",
+                                                    "secondaryLabel": {
+                                                        "type": "string",
+                                                        "value": "40% / 38% / 21%"
+                                                    },
+                                                    "tertiaryLabel": null,
+                                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                                                    "stats": [{
+                                                            "label": {
+                                                                "type": "string",
+                                                                "value": "Liquidity"
+                                                            },
+                                                            "value": {
+                                                                "type": "dollar",
+                                                                "value": 987469224.7679334
+                                                            }
+                                                        }, {
+                                                            "label": {
+                                                                "type": "string",
+                                                                "value": "Supply"
+                                                            },
+                                                            "value": {
+                                                                "type": "number",
+                                                                "value": 964017359.6154884
+                                                            }
+                                                        }, {
+                                                            "label": {
+                                                                "type": "string",
+                                                                "value": "Volume"
+                                                            },
+                                                            "value": {
+                                                                "type": "dollar",
+                                                                "value": 104357256.63785174
+                                                            }
+                                                        }, {
+                                                            "label": {
+                                                                "type": "string",
+                                                                "value": "APY"
+                                                            },
+                                                            "value": {
+                                                                "type": "pct",
+                                                                "value": 0.21967582251025686
+                                                            }
+                                                        }, {
+                                                            "label": {
+                                                                "type": "string",
+                                                                "value": "Fee"
+                                                            },
+                                                            "value": {
+                                                                "type": "pct",
+                                                                "value": 0.0001
+                                                            }
+                                                        }, {
+                                                            "label": {
+                                                                "type": "string",
+                                                                "value": "Ratio"
+                                                            },
+                                                            "value": {
+                                                                "type": "string",
+                                                                "value": "40% / 38% / 21%"
+                                                            }
+                                                        }, {
+                                                            "label": {
+                                                                "type": "string",
+                                                                "value": "Share"
+                                                            },
+                                                            "value": {
+                                                                "type": "pct",
+                                                                "value": 0.0714767317983549
+                                                            }
+                                                        }],
+                                                    "info": [{
+                                                            "label": {
+                                                                "type": "string",
+                                                                "value": "App"
+                                                            },
+                                                            "value": {
+                                                                "type": "string",
+                                                                "value": "Curve"
+                                                            }
+                                                        }],
+                                                    "balanceDisplayMode": "default"
+                                                },
+                                                "type": "token",
+                                                "contractType": "app-token",
+                                                "context": {
+                                                    "symbol": "3Crv",
+                                                    "balance": 689048.1026219451,
+                                                    "decimals": 18,
+                                                    "balanceRaw": "689048102621945051320830",
+                                                    "price": 1.023898472376628
+                                                },
+                                                "breakdown": [{
+                                                        "key": "2954542554",
+                                                        "appId": null,
+                                                        "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
+                                                        "network": "ethereum",
+                                                        "balanceUSD": 283127.1718023509,
+                                                        "metaType": "supplied",
+                                                        "type": "token",
+                                                        "contractType": "base-token",
+                                                        "breakdown": [],
+                                                        "context": {
+                                                            "symbol": "DAI",
+                                                            "balance": 282280.33080992114,
+                                                            "decimals": 18,
+                                                            "balanceRaw": "282280330809921131409991",
+                                                            "price": 1.003
+                                                        },
+                                                        "displayProps": {
+                                                            "label": "DAI",
+                                                            "secondaryLabel": {
+                                                                "type": "dollar",
+                                                                "value": 1.003
+                                                            },
+                                                            "tertiaryLabel": null,
+                                                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png"],
+                                                            "stats": [],
+                                                            "info": [],
+                                                            "balanceDisplayMode": "default"
+                                                        }
+                                                    }, {
+                                                        "key": "1737803529",
+                                                        "appId": null,
+                                                        "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+                                                        "network": "ethereum",
+                                                        "balanceUSD": 268842.942445572,
+                                                        "metaType": "supplied",
+                                                        "type": "token",
+                                                        "contractType": "base-token",
+                                                        "breakdown": [],
+                                                        "context": {
+                                                            "symbol": "USDC",
+                                                            "balance": 268306.329786,
+                                                            "decimals": 6,
+                                                            "balanceRaw": "268306329786",
+                                                            "price": 1.002
+                                                        },
+                                                        "displayProps": {
+                                                            "label": "USDC",
+                                                            "secondaryLabel": {
+                                                                "type": "dollar",
+                                                                "value": 1.002
+                                                            },
+                                                            "tertiaryLabel": null,
+                                                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png"],
+                                                            "stats": [],
+                                                            "info": [],
+                                                            "balanceDisplayMode": "default"
+                                                        }
+                                                    }, {
+                                                        "key": "1734821010",
+                                                        "appId": null,
+                                                        "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+                                                        "network": "ethereum",
+                                                        "balanceUSD": 153840.615130068,
+                                                        "metaType": "supplied",
+                                                        "type": "token",
+                                                        "contractType": "base-token",
+                                                        "breakdown": [],
+                                                        "context": {
+                                                            "symbol": "USDT",
+                                                            "balance": 153533.548034,
+                                                            "decimals": 6,
+                                                            "balanceRaw": "153533548034",
+                                                            "price": 1.002
+                                                        },
+                                                        "displayProps": {
+                                                            "label": "USDT",
+                                                            "secondaryLabel": {
+                                                                "type": "dollar",
+                                                                "value": 1.002
+                                                            },
+                                                            "tertiaryLabel": null,
+                                                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                                                            "stats": [],
+                                                            "info": [],
+                                                            "balanceDisplayMode": "default"
+                                                        }
+                                                    }]
+                                            }]
+                                    }]
+                            }]
+                    }]
+            }
+        },
+        "locked": {},
+        "nft": {}
+    },
+    "totals": [{
+            "key": "2783218538",
+            "type": "contract-position",
+            "network": "ethereum",
+            "balanceUSD": 57850.90448521589
+        }, {
+            "key": "2205699740",
+            "type": "contract-position",
+            "network": "ethereum",
+            "balanceUSD": 2624733.614845819
+        }],
+    "errors": [],
+    "app": {
+        "appId": "convex",
+        "network": "ethereum",
+        "data": [{
+                "key": "2783218538",
+                "type": "position",
+                "appId": "convex",
+                "address": "0x3fe65692bfcd0e6cf84cb1e7d24108e434a7587e",
+                "metaType": null,
+                "balanceUSD": 57850.90448521589,
+                "contractType": "contract-position",
+                "network": "ethereum",
+                "displayProps": {
+                    "label": "cvxCRV",
+                    "secondaryLabel": {
+                        "type": "dollar",
+                        "value": 1.36
+                    },
+                    "tertiaryLabel": null,
+                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x62b9c7356a2dc64a1969e19c23e4f579f9810aa7.png"],
+                    "stats": [{
+                            "label": {
+                                "type": "string",
+                                "value": "APR"
+                            },
+                            "value": {
+                                "type": "pct",
+                                "value": 18.11354392471931
+                            }
+                        }, {
+                            "label": {
+                                "type": "string",
+                                "value": "Liquidity"
+                            },
+                            "value": {
+                                "type": "dollar",
+                                "value": 288416191.66149
+                            }
+                        }],
+                    "info": [{
+                            "label": {
+                                "type": "string",
+                                "value": "App"
+                            },
+                            "value": {
+                                "type": "string",
+                                "value": "Convex"
+                            }
+                        }],
+                    "balanceDisplayMode": "default"
+                },
+                "breakdown": [{
+                        "key": "2731453312",
+                        "appId": null,
+                        "address": "0x62b9c7356a2dc64a1969e19c23e4f579f9810aa7",
+                        "network": "ethereum",
+                        "balanceUSD": 57834.65870630748,
+                        "metaType": "supplied",
+                        "type": "token",
+                        "contractType": "base-token",
+                        "breakdown": [],
+                        "context": {
+                            "symbol": "cvxCRV",
+                            "balance": 42525.48434287314,
+                            "decimals": 18,
+                            "balanceRaw": "42525484342873143819446",
+                            "price": 1.36
+                        },
+                        "displayProps": {
+                            "label": "cvxCRV",
+                            "secondaryLabel": {
+                                "type": "dollar",
+                                "value": 1.36
+                            },
+                            "tertiaryLabel": null,
+                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x62b9c7356a2dc64a1969e19c23e4f579f9810aa7.png"],
+                            "stats": [],
+                            "info": [],
+                            "balanceDisplayMode": "default"
+                        }
+                    }, {
+                        "key": "1184884304",
+                        "appId": null,
+                        "address": "0xd533a949740bb3306d119cc777fa900ba034cd52",
+                        "network": "ethereum",
+                        "balanceUSD": 9.206486314869716,
+                        "metaType": "claimable",
+                        "type": "token",
+                        "contractType": "base-token",
+                        "breakdown": [],
+                        "context": {
+                            "symbol": "CRV",
+                            "balance": 6.5760616534783685,
+                            "decimals": 18,
+                            "balanceRaw": "6576061653478368757",
+                            "price": 1.4
+                        },
+                        "displayProps": {
+                            "label": "CRV",
+                            "secondaryLabel": {
+                                "type": "dollar",
+                                "value": 1.4
+                            },
+                            "tertiaryLabel": null,
+                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52.png"],
+                            "stats": [],
+                            "info": [],
+                            "balanceDisplayMode": "default"
+                        }
+                    }, {
+                        "key": "1576911199",
+                        "appId": null,
+                        "address": "0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b",
+                        "network": "ethereum",
+                        "balanceUSD": 3.1928039969012394,
+                        "metaType": "claimable",
+                        "type": "token",
+                        "contractType": "base-token",
+                        "breakdown": [],
+                        "context": {
+                            "symbol": "CVX",
+                            "balance": 0.41735999959493325,
+                            "decimals": 18,
+                            "balanceRaw": "417359999594933268",
+                            "price": 7.65
+                        },
+                        "displayProps": {
+                            "label": "CVX",
+                            "secondaryLabel": {
+                                "type": "dollar",
+                                "value": 7.65
+                            },
+                            "tertiaryLabel": null,
+                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b.png"],
+                            "stats": [],
+                            "info": [],
+                            "balanceDisplayMode": "default"
+                        }
+                    }, {
+                        "key": "3332652496",
+                        "appId": "curve",
+                        "address": "0x6c3f90f043a72fa612cbac8115ee7e52bde6e490",
+                        "network": "ethereum",
+                        "balanceUSD": 3.8464885966480384,
+                        "metaType": "claimable",
+                        "displayProps": {
+                            "label": "DAI / USDC / USDT",
+                            "secondaryLabel": {
+                                "type": "string",
+                                "value": "40% / 38% / 21%"
+                            },
+                            "tertiaryLabel": null,
+                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                            "stats": [{
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Liquidity"
+                                    },
+                                    "value": {
+                                        "type": "dollar",
+                                        "value": 987469224.7679334
+                                    }
+                                }, {
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Supply"
+                                    },
+                                    "value": {
+                                        "type": "number",
+                                        "value": 964017359.6154884
+                                    }
+                                }, {
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Volume"
+                                    },
+                                    "value": {
+                                        "type": "dollar",
+                                        "value": 104357256.63785174
+                                    }
+                                }, {
+                                    "label": {
+                                        "type": "string",
+                                        "value": "APY"
+                                    },
+                                    "value": {
+                                        "type": "pct",
+                                        "value": 0.21967582251025686
+                                    }
+                                }, {
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Fee"
+                                    },
+                                    "value": {
+                                        "type": "pct",
+                                        "value": 0.0001
+                                    }
+                                }, {
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Ratio"
+                                    },
+                                    "value": {
+                                        "type": "string",
+                                        "value": "40% / 38% / 21%"
+                                    }
+                                }, {
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Share"
+                                    },
+                                    "value": {
+                                        "type": "pct",
+                                        "value": 3.8969308520619954e-7
+                                    }
+                                }],
+                            "info": [{
+                                    "label": {
+                                        "type": "string",
+                                        "value": "App"
+                                    },
+                                    "value": {
+                                        "type": "string",
+                                        "value": "Curve"
+                                    }
+                                }],
+                            "balanceDisplayMode": "default"
+                        },
+                        "type": "token",
+                        "contractType": "app-token",
+                        "context": {
+                            "symbol": "3Crv",
+                            "balance": 3.7567089906089404,
+                            "decimals": 18,
+                            "balanceRaw": "3756708990608940364",
+                            "price": 1.023898472376628
+                        },
+                        "breakdown": [{
+                                "key": "2954542554",
+                                "appId": null,
+                                "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
+                                "network": "ethereum",
+                                "balanceUSD": 1.543617038851561,
+                                "metaType": "supplied",
+                                "type": "token",
+                                "contractType": "base-token",
+                                "breakdown": [],
+                                "context": {
+                                    "symbol": "DAI",
+                                    "balance": 1.5390000387353553,
+                                    "decimals": 18,
+                                    "balanceRaw": "1539000038735355409",
+                                    "price": 1.003
+                                },
+                                "displayProps": {
+                                    "label": "DAI",
+                                    "secondaryLabel": {
+                                        "type": "dollar",
+                                        "value": 1.003
+                                    },
+                                    "tertiaryLabel": null,
+                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png"],
+                                    "stats": [],
+                                    "info": [],
+                                    "balanceDisplayMode": "default"
+                                }
+                            }, {
+                                "key": "1737803529",
+                                "appId": null,
+                                "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+                                "network": "ethereum",
+                                "balanceUSD": 1.4657386259999998,
+                                "metaType": "supplied",
+                                "type": "token",
+                                "contractType": "base-token",
+                                "breakdown": [],
+                                "context": {
+                                    "symbol": "USDC",
+                                    "balance": 1.462813,
+                                    "decimals": 6,
+                                    "balanceRaw": "1462813",
+                                    "price": 1.002
+                                },
+                                "displayProps": {
+                                    "label": "USDC",
+                                    "secondaryLabel": {
+                                        "type": "dollar",
+                                        "value": 1.002
+                                    },
+                                    "tertiaryLabel": null,
+                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png"],
+                                    "stats": [],
+                                    "info": [],
+                                    "balanceDisplayMode": "default"
+                                }
+                            }, {
+                                "key": "1734821010",
+                                "appId": null,
+                                "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+                                "network": "ethereum",
+                                "balanceUSD": 0.838743138,
+                                "metaType": "supplied",
+                                "type": "token",
+                                "contractType": "base-token",
+                                "breakdown": [],
+                                "context": {
+                                    "symbol": "USDT",
+                                    "balance": 0.837069,
+                                    "decimals": 6,
+                                    "balanceRaw": "837069",
+                                    "price": 1.002
+                                },
+                                "displayProps": {
+                                    "label": "USDT",
+                                    "secondaryLabel": {
+                                        "type": "dollar",
+                                        "value": 1.002
+                                    },
+                                    "tertiaryLabel": null,
+                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                                    "stats": [],
+                                    "info": [],
+                                    "balanceDisplayMode": "default"
+                                }
+                            }]
+                    }]
+            }, {
+                "key": "2205699740",
+                "type": "position",
+                "appId": "convex",
+                "address": "0x4a2631d090e8b40bBDe245e687BF09e5e534A239",
+                "metaType": null,
+                "balanceUSD": 2624733.614845819,
+                "contractType": "contract-position",
+                "network": "ethereum",
+                "displayProps": {
+                    "label": "USDN / DAI / USDC / USDT",
+                    "secondaryLabel": {
+                        "type": "dollar",
+                        "value": 1.0557945843211585
+                    },
+                    "tertiaryLabel": null,
+                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x674c6ad92fd080e4004b2312b45f796a192d27a0.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                    "stats": [{
+                            "label": {
+                                "type": "string",
+                                "value": "APR"
+                            },
+                            "value": {
+                                "type": "pct",
+                                "value": 16.911552831991862
+                            }
+                        }, {
+                            "label": {
+                                "type": "string",
+                                "value": "Liquidity"
+                            },
+                            "value": {
+                                "type": "dollar",
+                                "value": 21612297.849123623
+                            }
+                        }],
+                    "info": [{
+                            "label": {
+                                "type": "string",
+                                "value": "App"
+                            },
+                            "value": {
+                                "type": "string",
+                                "value": "Convex"
+                            }
+                        }],
+                    "balanceDisplayMode": "default"
+                },
+                "breakdown": [{
+                        "key": "3069723179",
+                        "appId": "convex",
+                        "address": "0x3689f325e88c2363274e5f3d44b6dab8f9e1f524",
+                        "network": "ethereum",
+                        "balanceUSD": 2624050.783832952,
+                        "metaType": "supplied",
+                        "displayProps": {
+                            "label": "USDN / DAI / USDC / USDT",
+                            "secondaryLabel": {
+                                "type": "dollar",
+                                "value": 1.0557945843211585
+                            },
+                            "tertiaryLabel": null,
+                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x674c6ad92fd080e4004b2312b45f796a192d27a0.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                            "stats": [{
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Liquidity"
+                                    },
+                                    "value": {
+                                        "type": "dollar",
+                                        "value": 21612297.849123623
+                                    }
+                                }, {
+                                    "label": {
+                                        "type": "string",
+                                        "value": "Share"
+                                    },
+                                    "value": {
+                                        "type": "pct",
+                                        "value": 12.141470574538454
+                                    }
+                                }],
+                            "info": [{
+                                    "label": {
+                                        "type": "string",
+                                        "value": "App"
+                                    },
+                                    "value": {
+                                        "type": "string",
+                                        "value": "Convex"
+                                    }
+                                }],
+                            "balanceDisplayMode": "default"
+                        },
+                        "type": "token",
+                        "contractType": "app-token",
+                        "context": {
+                            "symbol": "cvxusdn3CRV",
+                            "balance": 2485380.037746766,
+                            "decimals": 18,
+                            "balanceRaw": "2485380037746766086129299",
+                            "price": 1.0557945843211585
+                        },
+                        "breakdown": [{
+                                "key": "774872201",
+                                "appId": "curve",
+                                "address": "0x4f3e8f405cf5afc05d68142f3783bdfe13811522",
+                                "network": "ethereum",
+                                "balanceUSD": 2624050.783832952,
+                                "metaType": "supplied",
+                                "displayProps": {
+                                    "label": "USDN / DAI / USDC / USDT",
+                                    "secondaryLabel": {
+                                        "type": "string",
+                                        "value": "73% / 26%"
+                                    },
+                                    "tertiaryLabel": null,
+                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x674c6ad92fd080e4004b2312b45f796a192d27a0.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                                    "stats": [{
+                                            "label": {
+                                                "type": "string",
+                                                "value": "Liquidity"
+                                            },
+                                            "value": {
+                                                "type": "dollar",
+                                                "value": 25011163.87593538
+                                            }
+                                        }, {
+                                            "label": {
+                                                "type": "string",
+                                                "value": "Supply"
+                                            },
+                                            "value": {
+                                                "type": "number",
+                                                "value": 23619754.494336132
+                                            }
+                                        }, {
+                                            "label": {
+                                                "type": "string",
+                                                "value": "Volume"
+                                            },
+                                            "value": {
+                                                "type": "dollar",
+                                                "value": 8162.683791281868
+                                            }
+                                        }, {
+                                            "label": {
+                                                "type": "string",
+                                                "value": "APY"
+                                            },
+                                            "value": {
+                                                "type": "pct",
+                                                "value": 0.06834065369238917
+                                            }
+                                        }, {
+                                            "label": {
+                                                "type": "string",
+                                                "value": "Fee"
+                                            },
+                                            "value": {
+                                                "type": "pct",
+                                                "value": 0.0004
+                                            }
+                                        }, {
+                                            "label": {
+                                                "type": "string",
+                                                "value": "Ratio"
+                                            },
+                                            "value": {
+                                                "type": "string",
+                                                "value": "73% / 26%"
+                                            }
+                                        }, {
+                                            "label": {
+                                                "type": "string",
+                                                "value": "Share"
+                                            },
+                                            "value": {
+                                                "type": "pct",
+                                                "value": 10.522463467360529
+                                            }
+                                        }],
+                                    "info": [{
+                                            "label": {
+                                                "type": "string",
+                                                "value": "App"
+                                            },
+                                            "value": {
+                                                "type": "string",
+                                                "value": "Curve"
+                                            }
+                                        }],
+                                    "balanceDisplayMode": "default"
+                                },
+                                "type": "token",
+                                "contractType": "app-token",
+                                "context": {
+                                    "symbol": "usdn3CRV",
+                                    "balance": 2485380.037746766,
+                                    "decimals": 18,
+                                    "balanceRaw": "2485380037746766086129299",
+                                    "price": 1.0557945843211585
+                                },
+                                "breakdown": [{
+                                        "key": "2932508538",
+                                        "appId": null,
+                                        "address": "0x674c6ad92fd080e4004b2312b45f796a192d27a0",
+                                        "network": "ethereum",
+                                        "balanceUSD": 1926275.2819383505,
+                                        "metaType": "supplied",
+                                        "type": "token",
+                                        "contractType": "base-token",
+                                        "breakdown": [],
+                                        "context": {
+                                            "symbol": "USDN",
+                                            "balance": 1939697.99204329,
+                                            "decimals": 18,
+                                            "balanceRaw": "1939697992043290014402951",
+                                            "price": 0.99308
+                                        },
+                                        "displayProps": {
+                                            "label": "USDN",
+                                            "secondaryLabel": {
+                                                "type": "dollar",
+                                                "value": 0.99308
+                                            },
+                                            "tertiaryLabel": null,
+                                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x674c6ad92fd080e4004b2312b45f796a192d27a0.png"],
+                                            "stats": [],
+                                            "info": [],
+                                            "balanceDisplayMode": "default"
+                                        }
+                                    }, {
+                                        "key": "1683546413",
+                                        "appId": "curve",
+                                        "address": "0x6c3f90f043a72fa612cbac8115ee7e52bde6e490",
+                                        "network": "ethereum",
+                                        "balanceUSD": 705515.2996686236,
+                                        "metaType": "supplied",
+                                        "displayProps": {
+                                            "label": "DAI / USDC / USDT",
+                                            "secondaryLabel": {
+                                                "type": "string",
+                                                "value": "40% / 38% / 21%"
+                                            },
+                                            "tertiaryLabel": null,
+                                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png", "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                                            "stats": [{
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "Liquidity"
+                                                    },
+                                                    "value": {
+                                                        "type": "dollar",
+                                                        "value": 987469224.7679334
+                                                    }
+                                                }, {
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "Supply"
+                                                    },
+                                                    "value": {
+                                                        "type": "number",
+                                                        "value": 964017359.6154884
+                                                    }
+                                                }, {
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "Volume"
+                                                    },
+                                                    "value": {
+                                                        "type": "dollar",
+                                                        "value": 104357256.63785174
+                                                    }
+                                                }, {
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "APY"
+                                                    },
+                                                    "value": {
+                                                        "type": "pct",
+                                                        "value": 0.21967582251025686
+                                                    }
+                                                }, {
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "Fee"
+                                                    },
+                                                    "value": {
+                                                        "type": "pct",
+                                                        "value": 0.0001
+                                                    }
+                                                }, {
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "Ratio"
+                                                    },
+                                                    "value": {
+                                                        "type": "string",
+                                                        "value": "40% / 38% / 21%"
+                                                    }
+                                                }, {
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "Share"
+                                                    },
+                                                    "value": {
+                                                        "type": "pct",
+                                                        "value": 0.0714767317983549
+                                                    }
+                                                }],
+                                            "info": [{
+                                                    "label": {
+                                                        "type": "string",
+                                                        "value": "App"
+                                                    },
+                                                    "value": {
+                                                        "type": "string",
+                                                        "value": "Curve"
+                                                    }
+                                                }],
+                                            "balanceDisplayMode": "default"
+                                        },
+                                        "type": "token",
+                                        "contractType": "app-token",
+                                        "context": {
+                                            "symbol": "3Crv",
+                                            "balance": 689048.1026219451,
+                                            "decimals": 18,
+                                            "balanceRaw": "689048102621945051320830",
+                                            "price": 1.023898472376628
+                                        },
+                                        "breakdown": [{
+                                                "key": "2954542554",
+                                                "appId": null,
+                                                "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
+                                                "network": "ethereum",
+                                                "balanceUSD": 283127.1718023509,
+                                                "metaType": "supplied",
+                                                "type": "token",
+                                                "contractType": "base-token",
+                                                "breakdown": [],
+                                                "context": {
+                                                    "symbol": "DAI",
+                                                    "balance": 282280.33080992114,
+                                                    "decimals": 18,
+                                                    "balanceRaw": "282280330809921131409991",
+                                                    "price": 1.003
+                                                },
+                                                "displayProps": {
+                                                    "label": "DAI",
+                                                    "secondaryLabel": {
+                                                        "type": "dollar",
+                                                        "value": 1.003
+                                                    },
+                                                    "tertiaryLabel": null,
+                                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6b175474e89094c44da98b954eedeac495271d0f.png"],
+                                                    "stats": [],
+                                                    "info": [],
+                                                    "balanceDisplayMode": "default"
+                                                }
+                                            }, {
+                                                "key": "1737803529",
+                                                "appId": null,
+                                                "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+                                                "network": "ethereum",
+                                                "balanceUSD": 268842.942445572,
+                                                "metaType": "supplied",
+                                                "type": "token",
+                                                "contractType": "base-token",
+                                                "breakdown": [],
+                                                "context": {
+                                                    "symbol": "USDC",
+                                                    "balance": 268306.329786,
+                                                    "decimals": 6,
+                                                    "balanceRaw": "268306329786",
+                                                    "price": 1.002
+                                                },
+                                                "displayProps": {
+                                                    "label": "USDC",
+                                                    "secondaryLabel": {
+                                                        "type": "dollar",
+                                                        "value": 1.002
+                                                    },
+                                                    "tertiaryLabel": null,
+                                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png"],
+                                                    "stats": [],
+                                                    "info": [],
+                                                    "balanceDisplayMode": "default"
+                                                }
+                                            }, {
+                                                "key": "1734821010",
+                                                "appId": null,
+                                                "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+                                                "network": "ethereum",
+                                                "balanceUSD": 153840.615130068,
+                                                "metaType": "supplied",
+                                                "type": "token",
+                                                "contractType": "base-token",
+                                                "breakdown": [],
+                                                "context": {
+                                                    "symbol": "USDT",
+                                                    "balance": 153533.548034,
+                                                    "decimals": 6,
+                                                    "balanceRaw": "153533548034",
+                                                    "price": 1.002
+                                                },
+                                                "displayProps": {
+                                                    "label": "USDT",
+                                                    "secondaryLabel": {
+                                                        "type": "dollar",
+                                                        "value": 1.002
+                                                    },
+                                                    "tertiaryLabel": null,
+                                                    "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xdac17f958d2ee523a2206206994597c13d831ec7.png"],
+                                                    "stats": [],
+                                                    "info": [],
+                                                    "balanceDisplayMode": "default"
+                                                }
+                                            }]
+                                    }]
+                            }]
+                    }, {
+                        "key": "1184884304",
+                        "appId": null,
+                        "address": "0xd533a949740bb3306d119cc777fa900ba034cd52",
+                        "network": "ethereum",
+                        "balanceUSD": 507.0027571949062,
+                        "metaType": "claimable",
+                        "type": "token",
+                        "contractType": "base-token",
+                        "breakdown": [],
+                        "context": {
+                            "symbol": "CRV",
+                            "balance": 362.1448265677902,
+                            "decimals": 18,
+                            "balanceRaw": "362144826567790162095",
+                            "price": 1.4
+                        },
+                        "displayProps": {
+                            "label": "CRV",
+                            "secondaryLabel": {
+                                "type": "dollar",
+                                "value": 1.4
+                            },
+                            "tertiaryLabel": null,
+                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52.png"],
+                            "stats": [],
+                            "info": [],
+                            "balanceDisplayMode": "default"
+                        }
+                    }, {
+                        "key": "1576911199",
+                        "appId": null,
+                        "address": "0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b",
+                        "network": "ethereum",
+                        "balanceUSD": 175.82825567201778,
+                        "metaType": "claimable",
+                        "type": "token",
+                        "contractType": "base-token",
+                        "breakdown": [],
+                        "context": {
+                            "symbol": "CVX",
+                            "balance": 22.984085708760492,
+                            "decimals": 18,
+                            "balanceRaw": "22984085708760494189",
+                            "price": 7.65
+                        },
+                        "displayProps": {
+                            "label": "CVX",
+                            "secondaryLabel": {
+                                "type": "dollar",
+                                "value": 7.65
+                            },
+                            "tertiaryLabel": null,
+                            "images": ["https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b.png"],
+                            "stats": [],
+                            "info": [],
+                            "balanceDisplayMode": "default"
+                        }
+                    }]
+            }],
+        "displayProps": {
+            "appName": "Convex",
+            "images": ["https://storage.googleapis.com/zapper-fi-assets/apps/convex.png"]
+        },
+        "meta": {
+            "total": 2682584.5193310347
+        }
+    }
 }
