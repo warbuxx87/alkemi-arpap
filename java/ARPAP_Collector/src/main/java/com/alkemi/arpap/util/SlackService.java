@@ -19,7 +19,9 @@ public class SlackService {
             ChatPostMessageResponse response = methods.chatPostMessage(request);
 //            System.out.println(response.toString());
         } catch (IOException iOException) {
+            iOException.printStackTrace();
         } catch (SlackApiException slackApiException) {
+            slackApiException.printStackTrace();
         }
     }
 }

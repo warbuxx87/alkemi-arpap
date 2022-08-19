@@ -20,7 +20,7 @@ public class CurveReport extends BasicReport {
             JsonNode pools = curveApi.getPoolInfo();
             for (int i = 0; i < pools.size(); i++) {
                 final JsonNode pool = pools.get(i);
-                if (CURVE_POOL_IDS.contains("'" + pool.get("id").asText() + "'")) {
+//                if (CURVE_POOL_IDS.contains("'" + pool.get("id").asText() + "'")) {
                     report += "\r\n" + ("------------------------------------------------");
                     final JsonNode name = pool.get("name");
                     final JsonNode usdTotal = pool.get("usdTotal");
@@ -34,7 +34,7 @@ public class CurveReport extends BasicReport {
                         final JsonNode coinInfo = pool.get("coins").get(j);
                         report += "\r\n" + (coinInfo.toString());
                     }
-                }
+//                }
             }
             writeFile("CurveDetails." + new Date().getTime() + ".report.txt", report);
             System.out.println(report);

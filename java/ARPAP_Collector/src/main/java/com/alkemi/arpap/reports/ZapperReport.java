@@ -17,8 +17,8 @@ public class ZapperReport extends BasicReport {
     }
 
     public static void run() {
+        String report = "printZapperAccountSummary";
         try {
-            String report = "printZapperAccountSummary";
             final String balancesString = zapperApi.getBalances();
             final String balances = balancesString;
             try ( Scanner scanner = new Scanner(balances)) {
@@ -45,7 +45,10 @@ public class ZapperReport extends BasicReport {
             }
             writeFile("ZapperAccountBalances." + new Date().getTime() + ".report.txt", report);
             writeFile("ZapperAccountBalances." + new Date().getTime() + ".raw.txt", balancesString);
-
+        } catch (Exception exception) {
+            exception.printStackTrace();
+        }
+        try {
             report = "CvXcrvPrices";
             final List<List<Double>> prices = zapperApi.getCrvCvxPrices();
             report += "\r\n" + (String.format("%40s %40s", "UTCcode", "USDPrice"));

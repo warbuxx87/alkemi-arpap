@@ -2,33 +2,53 @@ package com.alkemi.arpap.db;
 
 import static com.alkemi.arpap.conf.Constants.MONGO_DB_NAME;
 import static com.alkemi.arpap.conf.Constants.MONGO_URL;
+import com.mongodb.client.FindIterable;
 import com.mongodb.client.MongoClient;
 import com.mongodb.client.MongoClients;
 import com.mongodb.client.MongoCollection;
 import com.mongodb.client.MongoDatabase;
+import static com.mongodb.client.model.Filters.and;
+import static com.mongodb.client.model.Filters.gte;
+import static com.mongodb.client.model.Filters.lte;
+import java.util.Date;
 import org.bson.Document;
+import org.bson.conversions.Bson;
 
-public class MongoService {
+public final class MongoService {
 
-    static MongoClient client;
-    static MongoDatabase database;
-    static MongoCollection<Document> docs;
+    public MongoClient client;
+    MongoDatabase database;
+    public MongoCollection<Document> collection;
 
     public MongoService() {
         init();
     }
 
-    public static void write(Document doc) {
-        docs.insertOne(doc).getInsertedId().asObjectId().getValue();
-    }
-
-    public static Document read(String searchParamName, String searchParamValue) {
-        return docs.find(new Document(searchParamName, searchParamValue)).first();
-    }
-
-    public static void init() {
+    public void init() {
         client = MongoClients.create(MONGO_URL);
         database = client.getDatabase(MONGO_DB_NAME);
-        docs = database.getCollection("YahooFinancialResponses");
+        collection = database.getCollection(COLLECTION_NAME);
+    }
+    private static final String COLLECTION_NAME = "YahooFinancialResponses";
+
+    public void write(Document doc) {
+        collection.insertOne(doc).getInsertedId().asObjectId().getValue();
+    }
+
+    public Document readFirst(String searchParamName, String searchParamValue) {
+        return collection.find(new Document(searchParamName, searchParamValue)).first();
+    }
+
+    public FindIterable<Document> readAll(String searchParamName, String searchParamValue) {
+        return collection.find(new Document(searchParamName, searchParamValue));
+    }
+
+    public Double getLastValueOnDate(String dateString, String metric) {
+        Bson filter = and(gte("timestamp", new Date(dateString + " 00:00").getTime()),
+                lte("timestamp", new Date(dateString + " 23:59").getTime()));
+        final Document first = collection.find(filter)
+                .sort(new Document("timestamp", -1)).first();
+        final Double value = first.getDouble(metric);
+        return value;
     }
 }
