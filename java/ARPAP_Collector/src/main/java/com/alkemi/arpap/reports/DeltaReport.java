@@ -5,13 +5,23 @@ import java.util.Date;
 
 public class DeltaReport extends BasicReport {
 
+    public String[] metrics = new String[]{
+        "S&P500",
+        "GoldPriceInUSD",
+        "Russel2000",
+        "HighYieldBond500",
+        "DowJonesUSRealEstate",
+        "allCryptoMarketCapInUSD",
+        "BitcoinPrice",
+        "ArkanaBalance"
+    };
+
     public DeltaReport() {
         super();
     }
 
     public void run(String firstDateString, String secondDateString) {
         try {
-            String[] metrics = new String[]{"S&P500", "GoldPriceInUSD", "Russel2000", "HighYieldBond500", "DowJonesUSRealEstate", "allCryptoMarketCapInUSD"};
             String report = "printDeltaReport"
                     + String.format("\r\n%23s %23s %23s %23s %23s", "Metric", firstDateString, secondDateString, "Difference", "Growth%");
             for (String metric : metrics) {

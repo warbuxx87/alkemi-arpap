@@ -4,7 +4,9 @@ import com.alkemi.arpap.db.MongoService;
 import com.alkemi.arpap.util.FileService;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import java.text.SimpleDateFormat;
+import java.util.Date;
 import java.util.TimeZone;
+import org.bson.Document;
 
 public class BasicReport {
 
@@ -19,4 +21,17 @@ public class BasicReport {
         ms = new MongoService();
     }
 
+    public static void writeMetricToDB(String metric, float value) {
+        writeMetricToDB(metric, new Double(value));
+    }
+
+    public static void writeMetricToDB(String metric, Double value) {
+        try {
+            Document reportDocument = new Document("timestamp", new Date().getTime())
+                    .append(metric, value);
+            ms.write(reportDocument);
+        } catch (Exception exception) {
+            exception.printStackTrace();
+        }
+    }
 }

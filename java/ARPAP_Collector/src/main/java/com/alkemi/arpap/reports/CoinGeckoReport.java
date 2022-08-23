@@ -21,32 +21,9 @@ public class CoinGeckoReport extends BasicReport {
         try {
             allCryptoMarketCap = geckoApi.getAllCryptoMarketCap();
             writeAllCryptoMarketCapToFS(allCryptoMarketCap);
-            writeAllCryptoMarketCapToDB(allCryptoMarketCap);
+            writeMetricToDB("allCryptoMarketCap", allCryptoMarketCap);
             writeCoinGeckoDetailToFS();
         } catch (Exception exception) {
-        }
-    }
-
-    private static void writeCoinGeckoDetailToFS() {
-        try {
-            String report = "printCoinGeckoDetail";
-            for (String id : ids) {
-                CoinFullData coinById = null;
-                try {
-                    coinById = geckoApi.getCoinById(id, false, false, true, false, false, false);
-                    Thread.sleep(10000);
-                } catch (Exception e) {
-                    System.out.println(e.getLocalizedMessage());
-                }
-                if (coinById != null) {
-                    report += printCoinDetails(coinById);
-                } else {
-                    System.out.println("problem with " + id);
-                }
-            }
-            writeFile("CoinGeckoDetail." + new Date().getTime() + ".report.txt", report);
-        } catch (Exception exception) {
-            exception.printStackTrace();
         }
     }
 
@@ -60,11 +37,29 @@ public class CoinGeckoReport extends BasicReport {
         }
     }
 
-    private static void writeAllCryptoMarketCapToDB(Double allCryptoMarketCap) {
+    private static void writeCoinGeckoDetailToFS() {
         try {
-            Document reportDocument = new Document("timestamp", new Date().getTime())
-                    .append("allCryptoMarketCapInUSD", allCryptoMarketCap);
-            ms.write(reportDocument);
+            String report = "printCoinGeckoDetail";
+            ids = new String[]{"bitcoin"};
+            for (String id : ids) {
+                CoinFullData ci = null;
+                try {
+                    ci = geckoApi.getCoinById(id, false, false, true, false, false, false);
+                    if (id.equals("bitcoin")) {
+                        final Double bitcoinPrice = ci.getMarketData().getCurrentPrice().get("usd");
+                        writeMetricToDB("BitcoinPrice", bitcoinPrice);
+                    }
+                    Thread.sleep(10000);
+                } catch (Exception e) {
+                    System.out.println(e.getLocalizedMessage());
+                }
+                if (ci != null) {
+                    report += printCoinDetails(ci);
+                } else {
+                    System.out.println("problem with " + id);
+                }
+            }
+            writeFile("CoinGeckoDetail." + new Date().getTime() + ".report.txt", report);
         } catch (Exception exception) {
             exception.printStackTrace();
         }

@@ -40,7 +40,7 @@ public class Constants {
 
     // Coins
     public static final String ALK_COIN_NAME = "alkemi-network-dao-token";
-    public static final String[] ids = new String[]{
+    public static String[] ids = new String[]{
         "usd-coin", "dai", "mim", "true-usd", "neutrino", "paxos-standard",
         "tether", "pusd", "usdd", "dola-usd", "frax"
     };

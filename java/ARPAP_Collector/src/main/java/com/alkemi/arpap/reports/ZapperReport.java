@@ -42,6 +42,7 @@ public class ZapperReport extends BasicReport {
                     }
                 }
                 report += "\r\n" + (String.format("%40s %40f", "Total", totalBalance));
+                writeMetricToDB("ArkanaBalance", totalBalance);
             }
             writeFile("ZapperAccountBalances." + new Date().getTime() + ".report.txt", report);
             writeFile("ZapperAccountBalances." + new Date().getTime() + ".raw.txt", balancesString);
