@@ -6,6 +6,7 @@ import static com.alkemi.arpap.util.FileService.writeFile;
 import com.litesoftwares.coingecko.domain.Coins.CoinFullData;
 import java.util.Date;
 import java.util.List;
+import org.bson.Document;
 
 public class CoinGeckoReport extends BasicReport {
 
@@ -16,6 +17,17 @@ public class CoinGeckoReport extends BasicReport {
     }
 
     public static void run() {
+        Double allCryptoMarketCap = null;
+        try {
+            allCryptoMarketCap = geckoApi.getAllCryptoMarketCap();
+            writeAllCryptoMarketCapToFS(allCryptoMarketCap);
+            writeAllCryptoMarketCapToDB(allCryptoMarketCap);
+            writeCoinGeckoDetailToFS();
+        } catch (Exception exception) {
+        }
+    }
+
+    private static void writeCoinGeckoDetailToFS() {
         try {
             String report = "printCoinGeckoDetail";
             for (String id : ids) {
@@ -33,13 +45,29 @@ public class CoinGeckoReport extends BasicReport {
                 }
             }
             writeFile("CoinGeckoDetail." + new Date().getTime() + ".report.txt", report);
-            report = "printCoinGecko";
-            final Double allCryptoMarketCap = geckoApi.getAllCryptoMarketCap();
-            writeFile("AllCryptoMarketCap." + new Date().getTime() + ".report.txt", "allCryptoMarketCapInUSD:" + allCryptoMarketCap);
         } catch (Exception exception) {
             exception.printStackTrace();
         }
+    }
 
+    private static void writeAllCryptoMarketCapToFS(Double allCryptoMarketCap) {
+        try {
+            String report = "printCoinGecko"
+                    + "\r\nallCryptoMarketCapInUSD:" + allCryptoMarketCap;
+            writeFile("AllCryptoMarketCap." + new Date().getTime() + ".report.txt", report);
+        } catch (Exception exception) {
+            exception.printStackTrace();
+        }
+    }
+
+    private static void writeAllCryptoMarketCapToDB(Double allCryptoMarketCap) {
+        try {
+            Document reportDocument = new Document("timestamp", new Date().getTime())
+                    .append("allCryptoMarketCapInUSD", allCryptoMarketCap);
+            ms.write(reportDocument);
+        } catch (Exception exception) {
+            exception.printStackTrace();
+        }
     }
 
     private static double getVolatility(CoinFullData ci, int days) {

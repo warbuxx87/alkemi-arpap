@@ -13,7 +13,7 @@ public class BasicReport {
     static SimpleDateFormat sdf = new SimpleDateFormat("EEE, MMM d, yyyy hh:mm:ss a z");
     final static ObjectMapper mapper = new ObjectMapper();
 
-    public static void init() {
+    public BasicReport() {
         sdf.setTimeZone(TimeZone.getTimeZone("UTC"));
         fs = new FileService();
         ms = new MongoService();

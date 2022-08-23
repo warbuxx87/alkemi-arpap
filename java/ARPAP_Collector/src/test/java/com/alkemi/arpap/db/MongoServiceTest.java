@@ -57,13 +57,23 @@ public class MongoServiceTest {
     }
 
     @Test
-    public void testGetLastReportOnDate() {
+    public void testRussel2000Diff() {
         final Double julyValue = ms.getLastValueOnDate("July 31 2022", "Russel2000");
         final Double Aug17Value = ms.getLastValueOnDate("Aug 17 2022", "Russel2000");
         System.out.println(julyValue);
         System.out.println(Aug17Value);
         final double diff = Aug17Value - julyValue;
         assert (diff == -11.054900000000089d);
+    }
+
+    @Test
+    public void testGetLastReportOnDate() {
+        final Double julyValue = ms.getLastValueOnDate("July 31 2022", "allCryptoMarketCapInUSD");
+        final Double Aug17Value = ms.getLastValueOnDate("Aug 17 2022", "allCryptoMarketCapInUSD");
+        System.out.println(julyValue);
+        System.out.println(Aug17Value);
+        final double diff = Aug17Value - julyValue;
+        assert (diff == -30000d);
     }
 
 }

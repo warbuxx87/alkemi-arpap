@@ -8,6 +8,7 @@ import com.mongodb.client.MongoClients;
 import com.mongodb.client.MongoCollection;
 import com.mongodb.client.MongoDatabase;
 import static com.mongodb.client.model.Filters.and;
+import static com.mongodb.client.model.Filters.exists;
 import static com.mongodb.client.model.Filters.gte;
 import static com.mongodb.client.model.Filters.lte;
 import java.util.Date;
@@ -44,11 +45,14 @@ public final class MongoService {
     }
 
     public Double getLastValueOnDate(String dateString, String metric) {
-        Bson filter = and(gte("timestamp", new Date(dateString + " 00:00").getTime()),
-                lte("timestamp", new Date(dateString + " 23:59").getTime()));
-        final Document first = collection.find(filter)
-                .sort(new Document("timestamp", -1)).first();
-        final Double value = first.getDouble(metric);
-        return value;
+        Bson filter = and(
+                and(
+                        gte("timestamp", new Date(dateString + " 00:00").getTime()),
+                        lte("timestamp", new Date(dateString + " 23:59").getTime())
+                ),
+                exists(metric)
+        );
+        return collection.find(filter)
+                .sort(new Document("timestamp", -1)).first().getDouble(metric);
     }
 }
