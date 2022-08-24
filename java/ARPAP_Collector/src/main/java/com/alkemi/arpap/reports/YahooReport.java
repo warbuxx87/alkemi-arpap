@@ -5,17 +5,13 @@ import com.alkemi.arpap.service.YahooFinanceApiService;
 import java.util.Date;
 import org.bson.Document;
 
-public class YahooReport extends BasicReport {
+public class YahooReport implements BasicReport {
 
     static YahooFinanceApiService yahooApi;
 
-    public YahooReport() {
-        super();
-        yahooApi = new YahooFinanceApiService();
-    }
-
-    public void run() {
+    public boolean run() {
         try {
+            yahooApi = new YahooFinanceApiService();
             final Double snp = yahooApi.getSNP();
             final Double gold = yahooApi.getGold();
             final Double russel2000 = yahooApi.getRussel2000();
@@ -23,13 +19,14 @@ public class YahooReport extends BasicReport {
             final Double djusre = yahooApi.getDJUSRE();
             writeToFS(snp, russel2000, gold, hybIDX, djusre);
             writeToDB(snp, russel2000, gold, hybIDX, djusre);
+            return true;
         } catch (Exception exception) {
             exception.printStackTrace();
+            return false;
         }
-
     }
 
-    private void writeToDB(final Double snp, final Double russel2000, final Double gold, final Double hybIDX, final Double djusre) {
+    private static void writeToDB(final Double snp, final Double russel2000, final Double gold, final Double hybIDX, final Double djusre) {
         try {
             Document reportDocument = new Document("timestamp", new Date().getTime())
                     .append("S&P500", snp)
@@ -43,7 +40,7 @@ public class YahooReport extends BasicReport {
         }
     }
 
-    private void writeToFS(final Double snp, final Double russel2000, final Double gold, final Double hybIDX, final Double djusre) {
+    private static void writeToFS(final Double snp, final Double russel2000, final Double gold, final Double hybIDX, final Double djusre) {
         try {
             String report = "printYahooFinanceDetail";
             report += "\r\nS&P500:               " + snp;

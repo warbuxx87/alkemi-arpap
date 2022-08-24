@@ -1,5 +1,6 @@
 package com.alkemi.arpap.reports;
 
+import static com.alkemi.arpap.reports.BasicReport.writeMetricToDB;
 import static com.alkemi.arpap.util.FileService.writeFile;
 import com.alkemi.arpap.service.ZapperApiService;
 import com.fasterxml.jackson.core.type.TypeReference;
@@ -8,17 +9,15 @@ import java.util.Date;
 import java.util.List;
 import java.util.Scanner;
 
-public class ZapperReport extends BasicReport {
+public class ZapperReport implements BasicReport {
 
     static ZapperApiService zapperApi;
 
-    public ZapperReport() {
-        zapperApi = new ZapperApiService();
-    }
-
-    public static void run() {
+    public boolean run() {
         String report = "printZapperAccountSummary";
+        boolean success = true;
         try {
+            zapperApi = new ZapperApiService();
             final String balancesString = zapperApi.getBalances();
             final String balances = balancesString;
             try ( Scanner scanner = new Scanner(balances)) {
@@ -48,6 +47,7 @@ public class ZapperReport extends BasicReport {
             writeFile("ZapperAccountBalances." + new Date().getTime() + ".raw.txt", balancesString);
         } catch (Exception exception) {
             exception.printStackTrace();
+            success = false;
         }
         try {
             report = "CvXcrvPrices";
@@ -60,6 +60,8 @@ public class ZapperReport extends BasicReport {
             writeFile("CvXcrvPrices." + new Date().getTime() + ".report.txt", report);
         } catch (Exception exception) {
             exception.printStackTrace();
+            success = false;
         }
+        return success;
     }
 }

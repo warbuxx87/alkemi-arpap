@@ -5,21 +5,14 @@ import com.alkemi.arpap.util.FileService;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import java.text.SimpleDateFormat;
 import java.util.Date;
-import java.util.TimeZone;
 import org.bson.Document;
 
-public class BasicReport {
+public interface BasicReport {
 
-    static MongoService ms;
-    static FileService fs;
-    static SimpleDateFormat sdf = new SimpleDateFormat("EEE, MMM d, yyyy hh:mm:ss a z");
+    final static MongoService ms = new MongoService();
+    final static FileService fs = new FileService();
+    final static SimpleDateFormat sdf = new SimpleDateFormat("EEE, MMM d, yyyy hh:mm:ss a z");
     final static ObjectMapper mapper = new ObjectMapper();
-
-    public BasicReport() {
-        sdf.setTimeZone(TimeZone.getTimeZone("UTC"));
-        fs = new FileService();
-        ms = new MongoService();
-    }
 
     public static void writeMetricToDB(String metric, float value) {
         writeMetricToDB(metric, new Double(value));
@@ -34,4 +27,6 @@ public class BasicReport {
             exception.printStackTrace();
         }
     }
+
+    public boolean run();
 }

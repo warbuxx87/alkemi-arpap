@@ -3,9 +3,10 @@ package com.alkemi.arpap.reports;
 import static com.alkemi.arpap.util.FileService.writeFile;
 import java.util.Date;
 
-public class DeltaReport extends BasicReport {
+public class DeltaReport implements BasicReport {
 
-    public String[] metrics = new String[]{
+    // Metrics for Delta Report
+    public static String[] metrics = new String[]{
         "S&P500",
         "GoldPriceInUSD",
         "Russel2000",
@@ -16,11 +17,11 @@ public class DeltaReport extends BasicReport {
         "ArkanaBalance"
     };
 
-    public DeltaReport() {
-        super();
+    public boolean run() {
+        return run("July 31 2022", "Aug 17 2022");
     }
 
-    public void run(String firstDateString, String secondDateString) {
+    public boolean run(String firstDateString, String secondDateString) {
         try {
             String report = "printDeltaReport"
                     + String.format("\r\n%23s %23s %23s %23s %23s", "Metric", firstDateString, secondDateString, "Difference", "Growth%");
@@ -29,12 +30,14 @@ public class DeltaReport extends BasicReport {
                 report += String.format("\r\n%23s %23f %23f %23f %23f", metric, values[0], values[1], values[2], values[3]);
             }
             writeFile("Deltas." + new Date().getTime() + ".report.txt", report);
+            return true;
         } catch (Exception exception) {
             exception.printStackTrace();
+            return false;
         }
     }
 
-    public Double[] getDeltaValues(String metric, String firstDateString, String secondDateString) {
+    public static Double[] getDeltaValues(String metric, String firstDateString, String secondDateString) {
         Double snp1 = null;
         Double snp2 = null;
         try {

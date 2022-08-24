@@ -4,18 +4,18 @@ import static com.alkemi.arpap.conf.Constants.CURVE_POOL_IDS;
 import com.alkemi.arpap.service.CurveApiService;
 import static com.alkemi.arpap.util.FileService.writeFile;
 import com.fasterxml.jackson.databind.JsonNode;
+import java.net.NoRouteToHostException;
+import java.net.UnknownHostException;
 import java.util.Date;
 
-public class CurveReport extends BasicReport {
+public class CurveReport implements BasicReport {
 
     static CurveApiService curveApi;
 
-    public CurveReport() {
-        curveApi = new CurveApiService();
-    }
-
-    public static void run() {
+    public boolean run() {
+        boolean success = false;
         try {
+            curveApi = new CurveApiService();
             String report = "printCurveDetails";
             JsonNode pools = curveApi.getPoolInfo();
             for (int i = 0; i < pools.size(); i++) {
@@ -37,8 +37,14 @@ public class CurveReport extends BasicReport {
                 }
             }
             writeFile("CurveDetails." + new Date().getTime() + ".report.txt", report);
+            return true;
+        } catch (UnknownHostException | NoRouteToHostException exception) {
+            System.out.println("Network Failure");
+            System.out.println(exception.getClass());
+            return false;
         } catch (Exception exception) {
             exception.printStackTrace();
+            return false;
         }
     }
 }

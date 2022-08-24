@@ -1,30 +1,42 @@
 package com.alkemi.arpap.reports;
 
 import static com.alkemi.arpap.conf.Constants.ids;
+import static com.alkemi.arpap.reports.BasicReport.writeMetricToDB;
 import com.alkemi.arpap.service.CoinGeckoApiService;
 import static com.alkemi.arpap.util.FileService.writeFile;
 import com.litesoftwares.coingecko.domain.Coins.CoinFullData;
+import java.net.NoRouteToHostException;
+import java.net.UnknownHostException;
 import java.util.Date;
 import java.util.List;
-import org.bson.Document;
 
-public class CoinGeckoReport extends BasicReport {
+public class CoinGeckoReport implements BasicReport {
 
     static CoinGeckoApiService geckoApi;
 
-    public CoinGeckoReport() {
+    public boolean run() {
         geckoApi = new CoinGeckoApiService();
-    }
-
-    public static void run() {
         Double allCryptoMarketCap = null;
+        boolean success = true;
         try {
             allCryptoMarketCap = geckoApi.getAllCryptoMarketCap();
             writeAllCryptoMarketCapToFS(allCryptoMarketCap);
             writeMetricToDB("allCryptoMarketCap", allCryptoMarketCap);
-            writeCoinGeckoDetailToFS();
+        } catch (UnknownHostException | NoRouteToHostException exception) {
+            System.out.println("Network Failure");
+            System.out.println(exception.getClass());
+            return false;            
         } catch (Exception exception) {
+            exception.printStackTrace();
+            success = false;
         }
+        try {
+            writeCoinGeckoDetailToFS();
+        } catch (Exception e) {
+            e.printStackTrace();
+            success = false;
+        }
+        return success;
     }
 
     private static void writeAllCryptoMarketCapToFS(Double allCryptoMarketCap) {
@@ -40,7 +52,6 @@ public class CoinGeckoReport extends BasicReport {
     private static void writeCoinGeckoDetailToFS() {
         try {
             String report = "printCoinGeckoDetail";
-            ids = new String[]{"bitcoin"};
             for (String id : ids) {
                 CoinFullData ci = null;
                 try {
